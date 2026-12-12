@@ -1,4 +1,4 @@
-# RMIT Honorary Appointments — Bilingual Guide
+# RMIT Honorary Appointments — Trilingual Guide
 
 [English](#english) · [中文](#中文) · [Français](#français) · [Tiếng Việt](#tiếng-việt)
 
@@ -8,7 +8,7 @@
 
 ## English
 
-An unofficial bilingual guide (Chinese / English) to RMIT University's **Honorary Appointments Policy** (document ID 101) and **Honorary Appointments Procedure** (document ID 102), prepared for visiting scholars and international collaborators.
+An unofficial trilingual guide (Chinese / English / Vietnamese) to RMIT University's **Honorary Appointments Policy** (document ID 101) and **Honorary Appointments Procedure** (document ID 102), prepared for visiting scholars and international collaborators.
 
 ### What's inside
 
@@ -23,7 +23,7 @@ An unofficial bilingual guide (Chinese / English) to RMIT University's **Honorar
 
 ### Features
 
-- **中文 / English / 中英对照** language toggle
+- **三语 / 中文 / English / Tiếng Việt** view switch — all three languages shown together by default
 - Self-contained single HTML file — no build step, works offline
 - Responsive layout and print-friendly styles
 - Diagrams, process steps and a checklist with local progress saving
@@ -36,11 +36,11 @@ An unofficial bilingual guide (Chinese / English) to RMIT University's **Honorar
 
 ### Disclaimer
 
-This is an unofficial bilingual summary for personal study and communication. It is not a verbatim translation, does not reproduce Schedule 1 or the full *Status and Details*, and is **not legal, immigration or HR advice**. The official English text prevails.
+This is an unofficial trilingual summary for personal study and communication. It is not a verbatim translation, does not reproduce Schedule 1 or the full *Status and Details*, and is **not legal, immigration or HR advice**. The official English text prevails.
 
 ## 中文
 
-面向 CSC 访问学者与国际合作导师的 RMIT《荣誉聘任政策》（文件 ID 101）与《荣誉聘任程序》（文件 ID 102）中英双语导读。
+面向 CSC 访问学者与国际合作导师的中英越三语 RMIT《荣誉聘任政策》（文件 ID 101）与《荣誉聘任程序》（文件 ID 102）中英越三语导读。
 
 ### 内容
 
@@ -55,7 +55,7 @@ This is an unofficial bilingual summary for personal study and communication. It
 
 ### 特点
 
-- **中文 / English / 中英对照** 三种语言模式
+- **三语 / 中文 / English / Tiếng Việt** 四种视图：默认三语同屏，可切换单语
 - 单文件 HTML，无需构建，可离线打开
 - 响应式布局与打印样式
 - 流程图、步骤卡与可勾选清单（进度保存在本机浏览器）
@@ -68,11 +68,11 @@ This is an unofficial bilingual summary for personal study and communication. It
 
 ### 免责声明
 
-本页为非官方双语摘要，仅供个人学习与沟通使用；非逐字翻译，未纳入 Schedule 1 与 *Status and Details* 的全部内容，不构成法律、移民或人事建议。如与 RMIT 官方英文原文不一致，以官方原文为准。
+本页为非官方三语摘要，仅供个人学习与沟通使用；非逐字翻译，未纳入 Schedule 1 与 *Status and Details* 的全部内容，不构成法律、移民或人事建议。如与 RMIT 官方英文原文不一致，以官方原文为准。
 
 ## Français
 
-Guide bilingue non officiel (chinois / anglais) de la **Honorary Appointments Policy** (document ID 101) et de la **Honorary Appointments Procedure** (document ID 102) de l'Université RMIT, destiné aux chercheurs invités et aux collaborateurs internationaux.
+Guide trilingue non officiel (chinois / anglais / vietnamien) de la **Honorary Appointments Policy** (document ID 101) et de la **Honorary Appointments Procedure** (document ID 102) de l'Université RMIT, destiné aux chercheurs invités et aux collaborateurs internationaux.
 
 ### Contenu
 
@@ -87,7 +87,7 @@ Guide bilingue non officiel (chinois / anglais) de la **Honorary Appointments Po
 
 ### Caractéristiques
 
-- Bascule de langue **中文 / English / 中英对照**
+- Bascule **三语 / 中文 / English / Tiếng Việt** — les trois langues sont affichées ensemble par défaut
 - Fichier HTML unique et autonome — aucune compilation, fonctionne hors ligne
 - Mise en page adaptative et styles d'impression
 - Schémas, étapes du processus et liste de contrôle avec sauvegarde locale
@@ -100,11 +100,11 @@ Guide bilingue non officiel (chinois / anglais) de la **Honorary Appointments Po
 
 ### Avertissement
 
-Il s'agit d'un résumé bilingue non officiel, destiné à l'étude personnelle et à la communication. Ce n'est pas une traduction littérale, il ne reproduit pas le Schedule 1 ni l'intégralité de la rubrique *Status and Details*, et il **ne constitue pas un avis juridique, migratoire ou RH**. Le texte anglais officiel prévaut.
+Il s'agit d'un résumé trilingue non officiel, destiné à l'étude personnelle et à la communication. Ce n'est pas une traduction littérale, il ne reproduit pas le Schedule 1 ni l'intégralité de la rubrique *Status and Details*, et il **ne constitue pas un avis juridique, migratoire ou RH**. Le texte anglais officiel prévaut.
 
 ## Tiếng Việt
 
-Hướng dẫn song ngữ không chính thức (Trung / Anh) về **Chính sách Bổ nhiệm Danh dự** (ID 101) và **Quy trình Bổ nhiệm Danh dự** (ID 102) của Đại học RMIT, dành cho học giả thỉnh giảng và cộng tác viên quốc tế.
+Hướng dẫn ba ngôn ngữ không chính thức (Trung / Anh / Việt) về **Chính sách Bổ nhiệm Danh dự** (ID 101) và **Quy trình Bổ nhiệm Danh dự** (ID 102) của Đại học RMIT, dành cho học giả thỉnh giảng và cộng tác viên quốc tế.
 
 ### Nội dung
 
@@ -119,7 +119,7 @@ Hướng dẫn song ngữ không chính thức (Trung / Anh) về **Chính sách
 
 ### Tính năng
 
-- Chuyển đổi ngôn ngữ **中文 / English / 中英对照**
+- Chuyển đổi **三语 / 中文 / English / Tiếng Việt** — mặc định hiển thị cả ba ngôn ngữ
 - Tệp HTML duy nhất, không cần biên dịch, dùng được ngoại tuyến
 - Bố cục thích ứng và kiểu in
 - Sơ đồ, các bước quy trình và danh mục kiểm tra có lưu tiến độ trên trình duyệt
@@ -132,4 +132,4 @@ Hướng dẫn song ngữ không chính thức (Trung / Anh) về **Chính sách
 
 ### Miễn trừ trách nhiệm
 
-Đây là bản tóm tắt song ngữ không chính thức, chỉ dành cho mục đích học tập và trao đổi cá nhân. Đây không phải bản dịch nguyên văn, không bao gồm toàn bộ Schedule 1 hoặc mục *Status and Details*, và **không phải là tư vấn pháp lý, xuất nhập cảnh hay nhân sự**. Văn bản tiếng Anh chính thức của RMIT có hiệu lực áp dụng.
+Đây là bản tóm tắt ba ngôn ngữ không chính thức, chỉ dành cho mục đích học tập và trao đổi cá nhân. Đây không phải bản dịch nguyên văn, không bao gồm toàn bộ Schedule 1 hoặc mục *Status and Details*, và **không phải là tư vấn pháp lý, xuất nhập cảnh hay nhân sự**. Văn bản tiếng Anh chính thức của RMIT có hiệu lực áp dụng.

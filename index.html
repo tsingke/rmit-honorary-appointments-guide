@@ -4,20 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:,">
-<title>RMIT 荣誉聘任政策与程序 · 双语导读</title>
-<meta name="description" content="RMIT Honorary Appointments Policy 与 Procedure 的中英双语导读、流程梳理与实务提示。">
+<title>RMIT 荣誉聘任政策与程序 · 中英越三语导读</title>
+<meta name="description" content="RMIT Honorary Appointments Policy 与 Procedure 的中文、英文、越南文三语导读、流程梳理与实务提示。">
 <link rel="canonical" href="https://tsingke.github.io/rmit-honorary-appointments-guide/">
-<meta property="og:title" content="RMIT 荣誉聘任政策与程序 · 双语导读">
-<meta property="og:description" content="面向 CSC 访问学者的 RMIT Honorary Appointments Policy 与 Procedure 中英双语导读、流程梳理与实务提示。">
+<meta property="og:title" content="RMIT 荣誉聘任政策与程序 · 三语导读">
+<meta property="og:description" content="面向 CSC 访问学者的中文、英文、越南文三语导读：适用范围、头衔与流程、签证保险、续期规则。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tsingke.github.io/rmit-honorary-appointments-guide/">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:locale:alternate" content="en_AU">
+<meta property="og:locale:alternate" content="vi_VN">
 <meta property="og:image" content="https://tsingke.github.io/rmit-honorary-appointments-guide/og-cover.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <style>
+
 :root{
   --red:#E60028;
   --red-2:#B4001F;
@@ -317,98 +319,148 @@ footer .fine{margin-top:10px;font-size:11.5px;line-height:1.7}
   .step .num{width:42px;height:42px;border-radius:13px}
   .step::before{left:20px;top:42px}
 }
+
+
+/* ===== Trilingual layout ===== */
+body[data-mode="zh"] .tri-en, body[data-mode="zh"] .tri-vi{display:none!important}
+body[data-mode="en"] .tri-zh, body[data-mode="en"] .tri-vi{display:none!important}
+body[data-mode="vi"] .tri-zh, body[data-mode="vi"] .tri-en{display:none!important}
+body[data-mode="zh"] .m-en, body[data-mode="zh"] .m-vi{display:none!important}
+body[data-mode="en"] .m-zh, body[data-mode="en"] .m-vi{display:none!important}
+body[data-mode="vi"] .m-zh, body[data-mode="vi"] .m-en{display:none!important}
+
+.tri-block{display:block}
+body[data-mode="all"] .tri-block+.tri-block{margin-top:46px;padding-top:30px;border-top:1px dashed var(--line)}
+body[data-mode="all"] .tri-block::before{
+  content:attr(data-label);display:inline-block;margin-bottom:12px;
+  padding:4px 11px;border:1px solid var(--line);border-radius:999px;background:#fff;
+  font-size:10.5px;letter-spacing:.1em;color:var(--muted);font-weight:700;
+}
+body:not([data-mode="all"]) .tri-block::before{display:none}
+
+/* Chinese layer: hide English; English layer: hide Chinese */
+.tri-zh .en{display:none!important}
+.tri-en .zh{display:none!important}
+.tri-en .en{display:revert!important}
+.tri-vi h1,.tri-vi h2,.tri-vi h3,.tri-vi h4{font-family:Georgia,"Times New Roman",serif}
+
+/* hero language blocks */
+.hero-lang{display:block}
+body[data-mode="all"] .hero-lang+.hero-lang{margin-top:20px;padding-top:18px;border-top:1px solid rgba(255,255,255,.16)}
+.hero-lang h1{margin-top:8px}
+.hero-lang .meta{margin-top:14px}
+.hero .m-vi h1{font-family:Georgia,"Times New Roman",serif}
+
+/* nav / stats / footer language stacks */
+.nav-lang span{display:block;line-height:1.45}
+.src .m-zh,.src .m-en,.src .m-vi{display:block}
+.stat .l .m-zh,.stat .l .m-en,.stat .l .m-vi{display:block}
+footer .m-zh,footer .m-en,footer .m-vi{display:block}
+
+/* mode switch (redesigned) */
+.mode-switch{display:flex;align-items:center;gap:2px;flex:none;white-space:nowrap}
+.mode-switch button{font-size:12px;padding:6px 11px}
+.mode-switch button[data-mode="all"]{letter-spacing:.02em}
+@media (max-width:640px){
+  .nav-lang span{display:inline!important}
+  .nav-lang span+span::before{content:" · "}
+  .mode-switch button{font-size:11px;padding:5px 8px}
+  .topbar{gap:8px}
+}
+@media (max-width:380px){
+  .mode-switch button{font-size:10.5px;padding:5px 6px}
+}
+
 </style>
 </head>
-<body class="lang-zh">
+<body data-mode="all">
 <div class="progress" id="progress"></div>
-
 <header class="topbar">
   <div class="brand">
     <span class="mark">RMIT</span>
     <span>Policy Brief<small>Honorary Appointments · 2026</small></span>
   </div>
-  <div class="lang-switch" role="group" aria-label="语言切换 / Language">
-    <button data-lang="zh" class="active">中文</button>
-    <button data-lang="en">English</button>
-    <button data-lang="both">中英对照</button>
+  <div class="lang-switch mode-switch" role="group" aria-label="显示语言 / Display language">
+    <button data-mode="all" class="active" aria-pressed="true" title="三语对照 / Trilingual">三语</button>
+    <button data-mode="zh" aria-pressed="false" title="中文">中文</button>
+    <button data-mode="en" aria-pressed="false" title="English">EN</button>
+    <button data-mode="vi" aria-pressed="false" title="Tiếng Việt">VI</button>
   </div>
 </header>
-
 <div class="layout">
   <aside class="sidebar">
     <h4>目录 · Contents</h4>
     <nav>
-      <a href="#overview" class="active"><span class="no">01</span><span><span class="zh">概览与要点</span><span class="en">Overview</span></span></a>
-      <a href="#documents"><span class="no">02</span><span><span class="zh">两份文件的分工</span><span class="en">Policy vs Procedure</span></span></a>
-      <a href="#scope"><span class="no">03</span><span><span class="zh">适用范围与例外</span><span class="en">Scope</span></span></a>
-      <a href="#titles"><span class="no">04</span><span><span class="zh">头衔、期限与推荐人</span><span class="en">Titles &amp; Terms</span></span></a>
-      <a href="#process"><span class="no">05</span><span><span class="zh">提名与审批流程</span><span class="en">Nomination Process</span></span></a>
-      <a href="#timeline"><span class="no">06</span><span><span class="zh">时间线与续期</span><span class="en">Timeline &amp; Renewal</span></span></a>
-      <a href="#rights"><span class="no">07</span><span><span class="zh">权利、义务与保障</span><span class="en">Rights &amp; Obligations</span></span></a>
-      <a href="#checklist"><span class="no">08</span><span><span class="zh">提名材料清单</span><span class="en">Checklist</span></span></a>
-      <a href="#practical"><span class="no">09</span><span><span class="zh">CSC 访问学者实务提示</span><span class="en">For CSC Scholars</span></span></a>
-      <a href="#glossary"><span class="no">10</span><span><span class="zh">术语表</span><span class="en">Glossary</span></span></a>
+<a href="#overview" class="active"><span class="no">01</span><span class="nav-lang"><span class="m-zh">概览</span><span class="m-en">Overview</span><span class="m-vi">Tổng quan</span></span></a>
+<a href="#documents"><span class="no">02</span><span class="nav-lang"><span class="m-zh">两份文件的分工</span><span class="m-en">Policy vs Procedure</span><span class="m-vi">Chính sách và Quy trình</span></span></a>
+<a href="#scope"><span class="no">03</span><span class="nav-lang"><span class="m-zh">适用范围与例外</span><span class="m-en">Scope</span><span class="m-vi">Phạm vi áp dụng</span></span></a>
+<a href="#titles"><span class="no">04</span><span class="nav-lang"><span class="m-zh">头衔、期限与推荐人</span><span class="m-en">Titles &amp; Terms</span><span class="m-vi">Chức danh và thời hạn</span></span></a>
+<a href="#process"><span class="no">05</span><span class="nav-lang"><span class="m-zh">提名与审批流程</span><span class="m-en">Nomination Process</span><span class="m-vi">Quy trình đề cử</span></span></a>
+<a href="#timeline"><span class="no">06</span><span class="nav-lang"><span class="m-zh">时间线与续期</span><span class="m-en">Timeline &amp; Renewal</span><span class="m-vi">Thời hạn và gia hạn</span></span></a>
+<a href="#rights"><span class="no">07</span><span class="nav-lang"><span class="m-zh">权利、义务与保障</span><span class="m-en">Rights &amp; Obligations</span><span class="m-vi">Quyền và nghĩa vụ</span></span></a>
+<a href="#checklist"><span class="no">08</span><span class="nav-lang"><span class="m-zh">提名材料清单</span><span class="m-en">Checklist</span><span class="m-vi">Danh mục kiểm tra</span></span></a>
+<a href="#practical"><span class="no">09</span><span class="nav-lang"><span class="m-zh">CSC 访问学者实务提示</span><span class="m-en">For CSC Scholars</span><span class="m-vi">Lưu ý cho học giả CSC</span></span></a>
+<a href="#glossary"><span class="no">10</span><span class="nav-lang"><span class="m-zh">术语表</span><span class="m-en">Glossary</span><span class="m-vi">Thuật ngữ</span></span></a>
     </nav>
     <div class="src">
-      <b><span class="zh">来源</span><span class="en">Sources</span></b>
+      <b><span class="m-zh">来源</span><span class="m-en">Sources</span><span class="m-vi">Nguồn</span></b>
       <div>Policy ID 101 · Procedure ID 102</div>
-      <div><span class="zh">整理日期：2026-12-13</span><span class="en">Compiled: 2026-12-13</span></div>
-      <div><span class="zh">非官方译本，以 RMIT 英文原文为准。</span><span class="en">Unofficial translation; the English text prevails.</span></div>
+      <div><span class="m-zh">整理日期：2026-12-13</span><span class="m-en">Compiled: 2026-12-13</span><span class="m-vi">Biên soạn: 2026-12-13</span></div>
+      <div><span class="m-zh">非官方译本，以 RMIT 英文原文为准。</span><span class="m-en">Unofficial translation; the English text prevails.</span><span class="m-vi">Bản dịch không chính thức; văn bản tiếng Anh có hiệu lực.</span></div>
     </div>
   </aside>
-
   <main>
-    <!-- HERO -->
-    <section class="hero" id="top">
-      <div class="hero-grid">
-      <div class="inner">
-        <div class="kicker">RMIT Policy Brief · Honorary Appointments</div>
-        <h1>
-          <span class="zh">RMIT 荣誉聘任政策与程序</span>
-          <span class="en">Honorary Appointments Policy &amp; Procedure</span>
-        </h1>
-        <p class="zh">面向 CSC 访问学者的双语导读：一页看清谁适用、有哪些头衔、如何提名与审批、签证和保险要求，以及到期续期规则。</p>
-        <p class="en">A bilingual guide for CSC visiting scholars: who is covered, which titles exist, how nominations and approvals work, visa and insurance requirements, and renewal rules.</p>
-        <div class="meta">
-          <span><span class="zh">文件：</span><span class="en">Documents: </span><b>Policy 101 / Procedure 102</b></span>
-          <span><span class="zh">整理：</span><span class="en">Compiled: </span><b>2026-12-13</b></span>
-          <span><span class="zh">性质：</span><span class="en">Status: </span><b><span class="zh">非官方双语摘要</span><span class="en">Unofficial bilingual summary</span></b></span>
-        </div>
-        <div class="actions">
-          <a class="btn primary" href="#overview"><span class="zh">开始阅读</span><span class="en">Start reading</span></a>
-          <a class="btn ghost" href="https://policies.rmit.edu.au/document/view.php?id=101" target="_blank" rel="noopener">Policy 101 ↗</a>
-          <a class="btn ghost" href="https://policies.rmit.edu.au/document/view.php?id=102" target="_blank" rel="noopener">Procedure 102 ↗</a>
-        </div>
+<section class="hero" id="top">
+  <div class="hero-grid">
+    <div class="inner">
+      <div class="kicker">RMIT POLICY BRIEF · HONORARY APPOINTMENTS</div>
+      <div class="hero-lang m-zh">
+        <h1>RMIT 荣誉聘任政策与程序</h1>
+        <p>面向 CSC 访问学者的三语导读：一页看清谁适用、有哪些头衔、如何提名与审批、签证和保险要求，以及到期续期规则。</p>
+        <div class="meta"><span>文件：<b>Policy 101 / Procedure 102</b></span><span>整理：<b>2026-12-13</b></span><span>性质：<b>非官方三语摘要</b></span></div>
       </div>
-      <svg class="hero-art" viewBox="0 0 360 300" fill="none" aria-hidden="true">
-        <circle cx="250" cy="120" r="96" stroke="rgba(255,255,255,.18)"/>
-        <circle cx="250" cy="120" r="62" stroke="rgba(255,255,255,.10)"/>
-        <path d="M250 24c-53 0-96 43-96 96s43 96 96 96 96-43 96-96" stroke="#FF5A45" stroke-width="2" stroke-linecap="round" opacity=".85"/>
-        <rect x="88" y="78" width="128" height="160" rx="12" fill="#FFFFFF" opacity=".97"/>
-        <rect x="104" y="98" width="58" height="6" rx="3" fill="#E60028"/>
-        <rect x="104" y="116" width="94" height="4" rx="2" fill="#D9DEE7"/>
-        <rect x="104" y="128" width="86" height="4" rx="2" fill="#D9DEE7"/>
-        <rect x="104" y="140" width="94" height="4" rx="2" fill="#D9DEE7"/>
-        <rect x="104" y="152" width="70" height="4" rx="2" fill="#D9DEE7"/>
-        <circle cx="192" cy="206" r="23" fill="#E60028"/>
-        <path d="M182 206l7 7 14-15" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="286" cy="196" r="34" fill="#1C2433" stroke="rgba(255,255,255,.2)"/>
-        <path d="M286 174c-8 8-12 14-12 22s4 14 12 22c8-8 12-14 12-22s-4-14-12-22z" stroke="#F3D9DE" stroke-width="1.8"/>
-        <path d="M264 196h44M270 184h32M270 208h32" stroke="#F3D9DE" stroke-width="1.4" opacity=".8"/>
-      </svg>
+      <div class="hero-lang m-en">
+        <h1>Honorary Appointments Policy &amp; Procedure</h1>
+        <p>A trilingual guide for CSC visiting scholars: who is covered, which titles exist, how nominations and approvals work, visa and insurance requirements, and renewal rules.</p>
+        <div class="meta"><span>Documents: <b>Policy 101 / Procedure 102</b></span><span>Compiled: <b>2026-12-13</b></span><span>Status: <b>Unofficial trilingual summary</b></span></div>
       </div>
-    </section>
-
-    <div class="stats">
-      <div class="stat"><div class="n">2</div><div class="l"><span class="zh">份核心文件：政策 + 程序</span><span class="en">Core documents: policy + procedure</span></div></div>
-      <div class="stat"><div class="n">3–24</div><div class="l"><span class="zh">访问学者单次访问期限</span><span class="en">Months per visiting academic appointment</span></div></div>
-      <div class="stat"><div class="n">90/45/10</div><div class="l"><span class="zh">到期前提醒天数</span><span class="en">Days before expiry for reminders</span></div></div>
-      <div class="stat"><div class="n">3</div><div class="l"><span class="zh">通常所需推荐人数量</span><span class="en">Referees normally required</span></div></div>
+      <div class="hero-lang m-vi">
+        <h1>Chính sách và Quy trình Bổ nhiệm Danh dự</h1>
+        <p>Hướng dẫn ba ngôn ngữ dành cho học giả thỉnh giảng CSC: ai thuộc phạm vi áp dụng, có những chức danh nào, cách đề cử và phê duyệt, yêu cầu thị thực và bảo hiểm, cùng quy định gia hạn.</p>
+        <div class="meta"><span>Tài liệu: <b>Policy 101 / Procedure 102</b></span><span>Biên soạn: <b>13/12/2026</b></span><span>Tính chất: <b>Bản tóm tắt ba ngôn ngữ không chính thức</b></span></div>
+      </div>
+      <div class="actions">
+        <a class="btn primary" id="startBtn" href="#overview">开始阅读</a>
+        <a class="btn ghost" href="https://policies.rmit.edu.au/document/view.php?id=101" target="_blank" rel="noopener">Policy 101 ↗</a>
+        <a class="btn ghost" href="https://policies.rmit.edu.au/document/view.php?id=102" target="_blank" rel="noopener">Procedure 102 ↗</a>
+      </div>
     </div>
-
-    <!-- 01 OVERVIEW -->
-    <section id="overview">
-      <div class="eyebrow">01 · Overview</div>
+    <svg class="hero-art" viewBox="0 0 360 300" fill="none" aria-hidden="true">
+      <circle cx="250" cy="120" r="96" stroke="rgba(255,255,255,.18)"/>
+      <circle cx="250" cy="120" r="62" stroke="rgba(255,255,255,.10)"/>
+      <path d="M250 24c-53 0-96 43-96 96s43 96 96 96 96-43 96-96" stroke="#FF5A45" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+      <rect x="88" y="78" width="128" height="160" rx="12" fill="#FFFFFF" opacity=".97"/>
+      <rect x="104" y="98" width="58" height="6" rx="3" fill="#E60028"/>
+      <rect x="104" y="116" width="94" height="4" rx="2" fill="#D9DEE7"/>
+      <rect x="104" y="128" width="86" height="4" rx="2" fill="#D9DEE7"/>
+      <rect x="104" y="140" width="94" height="4" rx="2" fill="#D9DEE7"/>
+      <rect x="104" y="152" width="70" height="4" rx="2" fill="#D9DEE7"/>
+      <circle cx="192" cy="206" r="23" fill="#E60028"/>
+      <path d="M182 206l7 7 14-15" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="286" cy="196" r="34" fill="#1C2433" stroke="rgba(255,255,255,.2)"/>
+      <path d="M286 174c-8 8-12 14-12 22s4 14 12 22c8-8 12-14 12-22s-4-14-12-22z" stroke="#F3D9DE" stroke-width="1.8"/>
+      <path d="M264 196h44M270 184h32M270 208h32" stroke="#F3D9DE" stroke-width="1.4" opacity=".8"/>
+    </svg>
+  </div>
+</section>
+<div class="stats">
+  <div class="stat"><div class="n">2</div><div class="l"><span class="m-zh">份核心文件：政策 + 程序</span><span class="m-en">Core documents: policy + procedure</span><span class="m-vi">tài liệu chính: chính sách + quy trình</span></div></div>
+  <div class="stat"><div class="n">3–24</div><div class="l"><span class="m-zh">访问学者单次访问期限（月）</span><span class="m-en">Months per visiting academic appointment</span><span class="m-vi">tháng mỗi lần bổ nhiệm học giả thỉnh giảng</span></div></div>
+  <div class="stat"><div class="n">90/45/10</div><div class="l"><span class="m-zh">到期前提醒天数</span><span class="m-en">Days before expiry for reminders</span><span class="m-vi">ngày nhắc nhở trước khi hết hạn</span></div></div>
+  <div class="stat"><div class="n">3</div><div class="l"><span class="m-zh">通常所需推荐人数量</span><span class="m-en">Referees normally required</span><span class="m-vi">người giới thiệu thông thường</span></div></div>
+</div>
+<section id="overview">
+  <div class="tri-block tri-zh" data-label="中文" lang="zh-CN"><div class="eyebrow">01 · Overview</div>
       <h2><span class="zh">先抓四个关键判断</span><span class="en">Four things to know first</span></h2>
       <p class="lede zh">RMIT 的荣誉聘任不是一份“聘书”那么简单：它由政策（Policy 101）设定原则与边界，再由程序（Procedure 102）规定提名、审批、录用、签证和续期的具体做法。对访问学者而言，最需要先弄清的是身份、期限、发起方和签证。</p>
       <p class="lede en">An honorary appointment at RMIT is more than a letter of invitation. The Policy (101) sets the principles and boundaries; the Procedure (102) sets the operational steps for nomination, approval, offer, visa and renewal. For visiting scholars, the first questions are status, duration, who initiates the nomination, and visa requirements.</p>
@@ -438,12 +490,67 @@ footer .fine{margin-top:10px;font-size:11.5px;line-height:1.7}
           <p class="zh">无澳洲居留权的国际访问学者须在入境前取得适当签证。RMIT 担保通常要求任期至少 3 个月；签证申请时需证明已购买综合健康保险；获签通知须在开始前提交。</p>
           <p class="en">International visiting academics without Australian residency need an appropriate visa before entry. RMIT sponsorship normally requires at least 3 months; comprehensive health insurance must be evidenced with the visa application; the grant notice must reach People team before the start date.</p>
         </div>
-      </div>
-    </section>
+      </div></div>
+  <div class="tri-block tri-en" data-label="English" lang="en"><div class="eyebrow">01 · Overview</div>
+      <h2><span class="zh">先抓四个关键判断</span><span class="en">Four things to know first</span></h2>
+      <p class="lede zh">RMIT 的荣誉聘任不是一份“聘书”那么简单：它由政策（Policy 101）设定原则与边界，再由程序（Procedure 102）规定提名、审批、录用、签证和续期的具体做法。对访问学者而言，最需要先弄清的是身份、期限、发起方和签证。</p>
+      <p class="lede en">An honorary appointment at RMIT is more than a letter of invitation. The Policy (101) sets the principles and boundaries; the Procedure (102) sets the operational steps for nomination, approval, offer, visa and renewal. For visiting scholars, the first questions are status, duration, who initiates the nomination, and visa requirements.</p>
 
-    <!-- 02 DOCUMENTS -->
-    <section id="documents">
-      <div class="eyebrow">02 · Documents</div>
+      <div class="grid two" style="margin-top:18px">
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.4 8.3-8 9-4.6-.7-8-4-8-9V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3><span class="zh">不是雇佣关系</span><span class="en">Not an employment relationship</span></h3>
+          <p class="zh">荣誉聘任不构成雇主/雇员或独立承包关系。没有工资，也不因该身份享受大学工伤保险；但在校方批准活动期间有个人意外、公共责任和职业赔偿保险。</p>
+          <p class="en">An honorary appointment does not create an employer–employee or contractor relationship. There is no salary and no workers compensation on that basis, though personal accident, public liability and professional indemnity cover apply to approved RMIT activities.</p>
+        </div>
+        <div class="card">
+          <div class="icon gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3><span class="zh">头衔有明确期限</span><span class="en">Titles are time-bound</span></h3>
+          <p class="zh">国际访问学者每次访问不少于 3 个月、不超过 2 年；其他固定期限荣誉/兼职头衔首次最长 3 年，可续期，每次最长 3 年。</p>
+          <p class="en">International visiting academics are appointed for at least 3 months and no more than 2 years per visit. Other fixed-term honorary/adjunct titles are initially up to 3 years, renewable for up to 3 years at a time.</p>
+        </div>
+        <div class="card">
+          <div class="icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6h6v6"/></svg></div>
+          <h3><span class="zh">提名由 RMIT 学院发起</span><span class="en">Nomination starts within RMIT</span></h3>
+          <p class="zh">提名须由 Dean、Centre/Institute Director 或同等职位者支持，通过 Service Request 提交；个人不能自行“申请”荣誉头衔。</p>
+          <p class="en">Nominations must be supported by a Dean, Centre/Institute Director or equivalent and submitted through a Service Request. Individuals do not apply for an honorary title themselves.</p>
+        </div>
+        <div class="card">
+          <div class="icon teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h5"/><circle cx="16" cy="16" r="2.4"/></svg></div>
+          <h3><span class="zh">签证与保险是硬门槛</span><span class="en">Visa and insurance are gates</span></h3>
+          <p class="zh">无澳洲居留权的国际访问学者须在入境前取得适当签证。RMIT 担保通常要求任期至少 3 个月；签证申请时需证明已购买综合健康保险；获签通知须在开始前提交。</p>
+          <p class="en">International visiting academics without Australian residency need an appropriate visa before entry. RMIT sponsorship normally requires at least 3 months; comprehensive health insurance must be evidenced with the visa application; the grant notice must reach People team before the start date.</p>
+        </div>
+      </div></div>
+  <div class="tri-block tri-vi" data-label="Tiếng Việt" lang="vi"><div class="eyebrow">01 · Overview</div>
+      <h2>Bốn điểm cần nắm trước tiên</h2>
+      <p class="lede">Bổ nhiệm danh dự tại RMIT không chỉ là một thư mời. Chính sách (Policy 101) quy định nguyên tắc và giới hạn; Quy trình (Procedure 102) quy định các bước đề cử, phê duyệt, thư mời, thị thực và gia hạn. Với học giả thỉnh giảng, cần nắm rõ tư cách, thời hạn, bên khởi xướng và yêu cầu thị thực.</p>
+
+      <div class="grid two" style="margin-top:18px">
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.4 8.3-8 9-4.6-.7-8-4-8-9V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3>Không phải quan hệ lao động</h3>
+          <p>Bổ nhiệm danh dự không tạo ra quan hệ chủ – người làm công hoặc nhà thầu độc lập. Không có lương và không có bảo hiểm tai nạn lao động theo tư cách này; tuy nhiên, bảo hiểm tai nạn cá nhân, trách nhiệm công cộng và trách nhiệm nghề nghiệp áp dụng cho các hoạt động đã được RMIT phê duyệt.</p>
+        </div>
+        <div class="card">
+          <div class="icon gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3>Chức danh có thời hạn</h3>
+          <p>Học giả thỉnh giảng quốc tế được bổ nhiệm tối thiểu 3 tháng và tối đa 2 năm mỗi lần. Các chức danh danh dự/kiêm nhiệm có thời hạn khác: lần đầu tối đa 3 năm, có thể gia hạn tối đa 3 năm mỗi lần.</p>
+        </div>
+        <div class="card">
+          <div class="icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6h6v6"/></svg></div>
+          <h3>Đề cử do đơn vị RMIT khởi xướng</h3>
+          <p>Đề cử phải được Trưởng khoa, Giám đốc Trung tâm/Viện hoặc tương đương ủng hộ và gửi qua Phiếu yêu cầu dịch vụ (Service Request). Cá nhân không tự nộp đơn xin chức danh danh dự.</p>
+        </div>
+        <div class="card">
+          <div class="icon teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h5"/><circle cx="16" cy="16" r="2.4"/></svg></div>
+          <h3>Thị thực và bảo hiểm là điều kiện bắt buộc</h3>
+          <p>Học giả thỉnh giảng quốc tế không có quyền cư trú tại Úc phải có thị thực phù hợp trước khi nhập cảnh. Bảo lãnh của RMIT thường yêu cầu thời hạn tối thiểu 3 tháng; phải chứng minh bảo hiểm y tế toàn diện khi xin thị thực; thông báo cấp thị thực phải được gửi trước ngày bắt đầu.</p>
+        </div>
+      </div></div>
+</section>
+<section id="documents">
+  <div class="tri-block tri-zh" data-label="中文" lang="zh-CN"><div class="eyebrow">02 · Documents</div>
       <h2><span class="zh">一份定规则，一份定流程</span><span class="en">One sets the rules, one sets the steps</span></h2>
       <p class="lede zh">阅读顺序建议：先用 Policy 判断“能不能做、边界在哪”，再用 Procedure 判断“由谁发起、交什么、谁批、多久”。</p>
       <p class="lede en">Suggested reading order: use the Policy to establish what is permitted and where the boundaries lie, then use the Procedure to see who initiates, what to submit, who approves, and how long it takes.</p>
@@ -499,12 +606,106 @@ footer .fine{margin-top:10px;font-size:11.5px;line-height:1.7}
         <b><span class="zh">信息边界</span><span class="en">Information boundary</span></b>
         <span class="zh">两个页面均未显示“政策编号”和“生效日期”，这两项需查看页面上的 <em>Status and Details</em>；本页也未展开 Schedule 1 的具体头衔定义与标准。下文依据页面可见条款整理，具体以 RMIT 官方英文原文为准。</span>
         <span class="en">Neither page displays a policy number or effective date; these are in the <em>Status and Details</em> tab. Schedule 1’s detailed title definitions and standards are not reproduced here. This page summarises the visible provisions; the official English text prevails.</span>
-      </div>
-    </section>
+      </div></div>
+  <div class="tri-block tri-en" data-label="English" lang="en"><div class="eyebrow">02 · Documents</div>
+      <h2><span class="zh">一份定规则，一份定流程</span><span class="en">One sets the rules, one sets the steps</span></h2>
+      <p class="lede zh">阅读顺序建议：先用 Policy 判断“能不能做、边界在哪”，再用 Procedure 判断“由谁发起、交什么、谁批、多久”。</p>
+      <p class="lede en">Suggested reading order: use the Policy to establish what is permitted and where the boundaries lie, then use the Procedure to see who initiates, what to submit, who approves, and how long it takes.</p>
 
-    <!-- 03 SCOPE -->
-    <section id="scope">
-      <div class="eyebrow">03 · Scope</div>
+      <div class="docs" style="margin-top:18px">
+        <div class="doc">
+          <span class="tag">Policy · ID 101</span>
+          <h3><span class="zh">荣誉聘任政策</span><span class="en">Honorary Appointments Policy</span></h3>
+          <div class="en-title">Principles, scope, obligations and safeguards</div>
+          <ul class="zh">
+            <li>目的与七项目标：公平、战略匹配、拓展教研、利用外部专长、多样性、学术网络、产业实践</li>
+            <li>适用范围与三类例外</li>
+            <li>非雇佣关系；头衔使用规范；职责范围</li>
+            <li>义务：Code of Conduct、利益冲突、信息安全、知识产权、儿童安全</li>
+            <li>设施与系统、入职、保险、知识产权、利益冲突、终止</li>
+            <li>过渡条款与配套文件（Procedure、Schedule 1）</li>
+          </ul>
+          <ul class="en">
+            <li>Purpose and seven objectives: fairness, strategic alignment, research and teaching breadth, external expertise, diversity, networks, industry practice</li>
+            <li>Scope and three exclusions</li>
+            <li>No employment relationship; use of title; contribution and duties</li>
+            <li>Obligations: Code of Conduct, conflict of interest, information governance, IP, child safety</li>
+            <li>Facilities and systems, induction, insurance, IP, conflict of interest, termination</li>
+            <li>Transitional provisions and related documents (Procedure, Schedule 1)</li>
+          </ul>
+        </div>
+        <div class="doc proc">
+          <span class="tag">Procedure · ID 102</span>
+          <h3><span class="zh">荣誉聘任程序</span><span class="en">Honorary Appointments Procedure</span></h3>
+          <div class="en-title">Nomination, approval, offer, visa and renewal</div>
+          <ul class="zh">
+            <li>提名主体、Service Request 与四类附件</li>
+            <li>各类头衔的期限与推荐人要求</li>
+            <li>Emeritus 委员会审批；其他头衔由相关 DVC 审批</li>
+            <li>保密、offer 内容、背景核查与接受</li>
+            <li>国际访问学者签证步骤与费用承担</li>
+            <li>90/45/10 天到期提醒、延期、重新提名与季度报告</li>
+          </ul>
+          <ul class="en">
+            <li>Who nominates, the Service Request and four attachment areas</li>
+            <li>Durations and referee requirements by title</li>
+            <li>Emeritus committee approval; other titles approved by the relevant DVC</li>
+            <li>Confidentiality, offer contents, checks and acceptance</li>
+            <li>Visa steps and cost responsibility for international visiting academics</li>
+            <li>90/45/10-day expiry notices, extensions, reappointment and quarterly reporting</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="connector"><span class="line"></span><span><span class="zh">政策设定边界</span><span class="en">Policy sets the boundaries</span></span><span>→</span><span><span class="zh">程序落地执行</span><span class="en">Procedure operationalises them</span></span><span class="line"></span></div>
+
+      <div class="callout info">
+        <b><span class="zh">信息边界</span><span class="en">Information boundary</span></b>
+        <span class="zh">两个页面均未显示“政策编号”和“生效日期”，这两项需查看页面上的 <em>Status and Details</em>；本页也未展开 Schedule 1 的具体头衔定义与标准。下文依据页面可见条款整理，具体以 RMIT 官方英文原文为准。</span>
+        <span class="en">Neither page displays a policy number or effective date; these are in the <em>Status and Details</em> tab. Schedule 1’s detailed title definitions and standards are not reproduced here. This page summarises the visible provisions; the official English text prevails.</span>
+      </div></div>
+  <div class="tri-block tri-vi" data-label="Tiếng Việt" lang="vi"><div class="eyebrow">02 · Documents</div>
+      <h2>Một tài liệu đặt quy tắc, một tài liệu đặt quy trình</h2>
+      <p class="lede">Thứ tự đọc nên là: dùng Policy để xác định “được phép hay không, giới hạn ở đâu”, sau đó dùng Procedure để xem “ai khởi xướng, nộp gì, ai phê duyệt, mất bao lâu”.</p>
+
+      <div class="docs" style="margin-top:18px">
+        <div class="doc">
+          <span class="tag">Policy · ID 101</span>
+          <h3>Chính sách Bổ nhiệm Danh dự</h3>
+          <div class="en-title">Honorary Appointments Policy</div>
+          <ul>
+            <li>Mục đích và bảy mục tiêu: công bằng, phù hợp chiến lược, mở rộng nghiên cứu và giảng dạy, tận dụng chuyên môn bên ngoài, đa dạng, mạng lưới học thuật, thực tiễn công nghiệp</li>
+            <li>Phạm vi áp dụng và ba nhóm ngoại lệ</li>
+            <li>Không phải quan hệ lao động; quy định sử dụng chức danh; phạm vi nhiệm vụ</li>
+            <li>Nghĩa vụ: Quy tắc ứng xử, xung đột lợi ích, quản trị thông tin, sở hữu trí tuệ, an toàn trẻ em</li>
+            <li>Cơ sở vật chất và hệ thống, hội nhập, bảo hiểm, sở hữu trí tuệ, xung đột lợi ích, chấm dứt</li>
+            <li>Điều khoản chuyển tiếp và tài liệu kèm theo (Procedure, Schedule 1)</li>
+          </ul>
+        </div>
+        <div class="doc proc">
+          <span class="tag">Procedure · ID 102</span>
+          <h3>Quy trình Bổ nhiệm Danh dự</h3>
+          <div class="en-title">Honorary Appointments Procedure</div>
+          <ul>
+            <li>Bên đề cử, Phiếu yêu cầu dịch vụ và bốn nhóm tài liệu đính kèm</li>
+            <li>Thời hạn và yêu cầu người giới thiệu theo từng chức danh</li>
+            <li>Hội đồng phê duyệt Emeritus; các chức danh khác do Phó Hiệu trưởng phụ trách phê duyệt</li>
+            <li>Bảo mật, nội dung thư mời, kiểm tra lý lịch và chấp thuận</li>
+            <li>Các bước thị thực và trách nhiệm chi phí cho học giả thỉnh giảng quốc tế</li>
+            <li>Nhắc nhở 90/45/10 ngày, gia hạn, tái đề cử và báo cáo định kỳ</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="connector"><span class="line"></span><span>Chính sách đặt giới hạn</span><span>→</span><span>Quy trình triển khai</span><span class="line"></span></div>
+
+      <div class="callout info">
+        <b>Giới hạn thông tin</b>
+        Hai trang không hiển thị số chính sách và ngày có hiệu lực; các thông tin này nằm trong tab <em>Status and Details</em>. Trang này cũng không trình bày đầy đủ định nghĩa và tiêu chí của Schedule 1. Nội dung dưới đây được tóm tắt từ các điều khoản công khai; văn bản tiếng Anh chính thức của RMIT có hiệu lực áp dụng.
+      </div></div>
+</section>
+<section id="scope">
+  <div class="tri-block tri-zh" data-label="中文" lang="zh-CN"><div class="eyebrow">03 · Scope</div>
       <h2><span class="zh">谁适用，谁不适用</span><span class="en">Who is covered — and who is not</span></h2>
       <p class="lede zh">政策适用于 RMIT 的荣誉聘任流程。明确排除三类人员，避免与雇佣、482 签证担保和荣誉学位混淆。</p>
       <p class="lede en">The Policy applies to RMIT’s honorary appointment process. Three groups are expressly excluded, avoiding confusion with employment, 482 visa sponsorship and honorary degrees.</p>
@@ -528,12 +729,56 @@ footer .fine{margin-top:10px;font-size:11.5px;line-height:1.7}
         <b><span class="zh">对 CSC 访问学者的含义</span><span class="en">What this means for CSC visiting scholars</span></b>
         <span class="zh">持 CSC 资助、无 RMIT 薪酬、以访问学者身份赴 RMIT 的人员，通常属于“International Visiting Academic”范围，应按访问学者路径由 RMIT 学院提名并审批——最终以 RMIT 的评估和签证安排为准。</span>
         <span class="en">A CSC-funded scholar who is unpaid by RMIT and visits as a visiting academic will normally fall within the “International Visiting Academic” pathway, nominated and approved through the RMIT area — subject to RMIT’s assessment and visa arrangements.</span>
-      </div>
-    </section>
+      </div></div>
+  <div class="tri-block tri-en" data-label="English" lang="en"><div class="eyebrow">03 · Scope</div>
+      <h2><span class="zh">谁适用，谁不适用</span><span class="en">Who is covered — and who is not</span></h2>
+      <p class="lede zh">政策适用于 RMIT 的荣誉聘任流程。明确排除三类人员，避免与雇佣、482 签证担保和荣誉学位混淆。</p>
+      <p class="lede en">The Policy applies to RMIT’s honorary appointment process. Three groups are expressly excluded, avoiding confusion with employment, 482 visa sponsorship and honorary degrees.</p>
 
-    <!-- 04 TITLES -->
-    <section id="titles">
-      <div class="eyebrow">04 · Titles &amp; Terms</div>
+      <div class="grid two" style="margin-top:18px">
+        <div class="card" style="border-top:4px solid var(--teal)">
+          <div class="icon teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div>
+          <h3><span class="zh">适用</span><span class="en">In scope</span></h3>
+          <p class="zh">RMIT 的荣誉聘任，包括荣誉教授、兼职学术、产业兼职、荣休教授，以及国际访问学者等由 Schedule 1 定义的头衔。</p>
+          <p class="en">Honorary appointments at RMIT, including honorary professors, adjunct academics, industry adjuncts, Emeritus Professors and international visiting academics as defined in Schedule 1.</p>
+        </div>
+        <div class="card" style="border-top:4px solid var(--red)">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></div>
+          <h3><span class="zh">不适用</span><span class="en">Out of scope</span></h3>
+          <p class="zh">① 现职固定期限或持续合同员工；② 来自其他机构、因服务获酬并由 482 签证（或后续替代签证）担保的学术人员；③ 校务委员会授予的荣誉奖项/荣誉学位（University Medals 除外）。</p>
+          <p class="en">(1) Current fixed-term or continuing employees; (2) academics from other institutions who are paid for service and sponsored under a 482 visa (or successor); (3) honorary awards/degrees conferred by Council, except University Medals.</p>
+        </div>
+      </div>
+
+      <div class="callout good">
+        <b><span class="zh">对 CSC 访问学者的含义</span><span class="en">What this means for CSC visiting scholars</span></b>
+        <span class="zh">持 CSC 资助、无 RMIT 薪酬、以访问学者身份赴 RMIT 的人员，通常属于“International Visiting Academic”范围，应按访问学者路径由 RMIT 学院提名并审批——最终以 RMIT 的评估和签证安排为准。</span>
+        <span class="en">A CSC-funded scholar who is unpaid by RMIT and visits as a visiting academic will normally fall within the “International Visiting Academic” pathway, nominated and approved through the RMIT area — subject to RMIT’s assessment and visa arrangements.</span>
+      </div></div>
+  <div class="tri-block tri-vi" data-label="Tiếng Việt" lang="vi"><div class="eyebrow">03 · Scope</div>
+      <h2>Ai thuộc phạm vi — ai không</h2>
+      <p class="lede">Chính sách áp dụng cho quy trình bổ nhiệm danh dự tại RMIT. Ba nhóm được loại trừ rõ ràng để tránh nhầm với quan hệ lao động, bảo lãnh thị thực 482 và bằng danh dự.</p>
+
+      <div class="grid two" style="margin-top:18px">
+        <div class="card" style="border-top:4px solid var(--teal)">
+          <div class="icon teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div>
+          <h3>Trong phạm vi</h3>
+          <p>Các bổ nhiệm danh dự tại RMIT, bao gồm giáo sư danh dự, kiêm nhiệm học thuật, kiêm nhiệm công nghiệp, Giáo sư Emeritus và học giả thỉnh giảng quốc tế theo định nghĩa tại Schedule 1.</p>
+        </div>
+        <div class="card" style="border-top:4px solid var(--red)">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></div>
+          <h3>Ngoài phạm vi</h3>
+          <p>(1) Nhân viên hiện có hợp đồng có thời hạn hoặc không thời hạn; (2) học giả từ cơ sở khác được trả thù lao và bảo lãnh theo thị thực 482 (hoặc thị thực kế nhiệm); (3) giải thưởng/bằng danh dự do Hội đồng Đại học trao, trừ University Medals.</p>
+        </div>
+      </div>
+
+      <div class="callout good">
+        <b>Ý nghĩa đối với học giả CSC</b>
+        Học giả được CSC tài trợ, không nhận lương từ RMIT và đến với tư cách học giả thỉnh giảng thường thuộc nhóm “International Visiting Academic”, được đơn vị RMIT đề cử và phê duyệt — tùy thuộc đánh giá và thỏa thuận thị thực của RMIT.
+      </div></div>
+</section>
+<section id="titles">
+  <div class="tri-block tri-zh" data-label="中文" lang="zh-CN"><div class="eyebrow">04 · Titles &amp; Terms</div>
       <h2><span class="zh">头衔、期限与推荐人</span><span class="en">Titles, durations and referees</span></h2>
       <p class="lede zh">不同头衔对应不同的期限与审批路径。访问学者的关键数字是“3 个月至 2 年”；其他固定期限头衔通常“3 年 + 3 年”续期。</p>
       <p class="lede en">Different titles carry different durations and approval routes. For visiting academics the key range is 3 months to 2 years; other fixed-term titles normally run in 3-year terms, renewable for up to 3 years.</p>
@@ -611,12 +856,132 @@ footer .fine{margin-top:10px;font-size:11.5px;line-height:1.7}
         <b><span class="zh">头衔使用规范</span><span class="en">Use of title</span></b>
         <span class="zh">聘任期间应使用“荣誉前缀 + 适当头衔”，例如 <b>Visiting Associate Professor of RMIT University</b>。头衔不得用于私人获利，或用于与大学无关、非为大学利益的目的；访问学者头衔通常仅限关联/访问期间。Emeritus 作为单数、包容性、非性别化头衔使用。</span>
         <span class="en">During the appointment, use the honorary prefix with the appropriate title, e.g. <b>Visiting Associate Professor of RMIT University</b>. Titles must not be used for private gain or for purposes unrelated to, or not in the interests of, the University. Visiting titles normally apply only for the period of the association/visit. “Emeritus” is used as a singular, inclusive, gender-neutral title.</span>
-      </div>
-    </section>
+      </div></div>
+  <div class="tri-block tri-en" data-label="English" lang="en"><div class="eyebrow">04 · Titles &amp; Terms</div>
+      <h2><span class="zh">头衔、期限与推荐人</span><span class="en">Titles, durations and referees</span></h2>
+      <p class="lede zh">不同头衔对应不同的期限与审批路径。访问学者的关键数字是“3 个月至 2 年”；其他固定期限头衔通常“3 年 + 3 年”续期。</p>
+      <p class="lede en">Different titles carry different durations and approval routes. For visiting academics the key range is 3 months to 2 years; other fixed-term titles normally run in 3-year terms, renewable for up to 3 years.</p>
 
-    <!-- 05 PROCESS -->
-    <section id="process">
-      <div class="eyebrow">05 · Process</div>
+      <div class="table-wrap">
+        <table class="tbl">
+          <thead>
+            <tr>
+              <th><span class="zh">类别</span><span class="en">Category</span></th>
+              <th><span class="zh">常见头衔</span><span class="en">Typical titles</span></th>
+              <th><span class="zh">期限</span><span class="en">Duration</span></th>
+              <th><span class="zh">批准</span><span class="en">Approval</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b><span class="zh">荣休</span><span class="en">Emeritus</span></b></td>
+              <td><span class="zh">Emeritus Professor</span><span class="en">Emeritus Professor</span></td>
+              <td><span class="zh">由 Schedule 1 规定；页面未列明固定期限</span><span class="en">Set by Schedule 1; no fixed term stated on the page</span></td>
+              <td><span class="zh">专门委员会（Vice-Chancellor 主持）</span><span class="en">Dedicated committee chaired by the Vice-Chancellor</span></td>
+            </tr>
+            <tr>
+              <td><b><span class="zh">荣誉</span><span class="en">Honorary</span></b></td>
+              <td><span class="zh">Honorary Professor / Associate Professor / Fellow</span><span class="en">Honorary Professor / Associate Professor / Fellow</span></td>
+              <td><span class="zh">首次最长 3 年，可续期，每次最长 3 年</span><span class="en">Initially up to 3 years; renewable for up to 3 years at a time</span></td>
+              <td><span class="zh">相关 Deputy Vice-Chancellor</span><span class="en">Relevant Deputy Vice-Chancellor</span></td>
+            </tr>
+            <tr>
+              <td><b><span class="zh">兼职学术</span><span class="en">Adjunct academic</span></b></td>
+              <td><span class="zh">Adjunct Professor / Associate Professor / Senior Fellow / Fellow / Associate</span><span class="en">Adjunct Professor / Associate Professor / Senior Fellow / Fellow / Associate</span></td>
+              <td><span class="zh">首次最长 3 年，可续期，每次最长 3 年</span><span class="en">Initially up to 3 years; renewable for up to 3 years at a time</span></td>
+              <td><span class="zh">相关 Deputy Vice-Chancellor</span><span class="en">Relevant Deputy Vice-Chancellor</span></td>
+            </tr>
+            <tr>
+              <td><b><span class="zh">产业兼职</span><span class="en">Industry adjunct</span></b></td>
+              <td><span class="zh">Industry Associate Professor / Senior Industry Fellow / Industry Fellow</span><span class="en">Industry Associate Professor / Senior Industry Fellow / Industry Fellow</span></td>
+              <td><span class="zh">首次最长 3 年，可续期，每次最长 3 年</span><span class="en">Initially up to 3 years; renewable for up to 3 years at a time</span></td>
+              <td><span class="zh">相关 Deputy Vice-Chancellor</span><span class="en">Relevant Deputy Vice-Chancellor</span></td>
+            </tr>
+            <tr>
+              <td><b><span class="zh">国际访问</span><span class="en">International visiting</span></b></td>
+              <td><span class="zh">Visiting Academic / Visiting Scholar（如 Visiting Associate Professor）</span><span class="en">Visiting Academic / Visiting Scholar (e.g. Visiting Associate Professor)</span></td>
+              <td><span class="zh">每次访问 3 个月至 2 年</span><span class="en">3 months to 2 years per visit</span></td>
+              <td><span class="zh">相关 Deputy Vice-Chancellor（越南校区为 Dean/Director）</span><span class="en">Relevant DVC (Dean/Director for Vietnam)</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3><span class="zh">推荐人要求（程序第 8 条）</span><span class="en">Referee requirements (Procedure clause 8)</span></h3>
+      <div class="grid two">
+        <div class="card">
+          <h4><span class="zh">荣休教授</span><span class="en">Emeritus Professor</span></h4>
+          <p class="zh">至少两名大学教授支持，其中包括相关 Deputy Vice-Chancellor；若被提名者本人是 DVC，须由另一名 DVC 支持。</p>
+          <p class="en">At least two university professors, including the relevant DVC; if the nominee is a DVC, another DVC must support.</p>
+        </div>
+        <div class="card">
+          <h4><span class="zh">荣誉教授 / 副教授 / 研究员</span><span class="en">Honorary Professor / Associate Professor / Fellow</span></h4>
+          <p class="zh">通常 3 份推荐，其中 1 份来自大学教授（高教）、Senior Educator（职教）或专业职员 Director；过去 3 年受雇于 RMIT 可免推荐；另需相应教授/高级教育者/主任支持。</p>
+          <p class="en">Normally 3 referees, including one university professor (HE), Senior Educator (VE) or professional staff Director; waived if employed by RMIT in the past 3 years; plus support from the relevant professor/senior educator/director.</p>
+        </div>
+        <div class="card">
+          <h4><span class="zh">兼职学术头衔</span><span class="en">Adjunct academic titles</span></h4>
+          <p class="zh">通常 3 份外部推荐，含 1 名教授；过去 3 年受雇于 RMIT 可免；Adjunct Professor/Associate Professor 需大学教授支持，其他兼职头衔至少需 Associate Professor 支持。</p>
+          <p class="en">Normally 3 external referees including one professor; waived if employed by RMIT in the past 3 years; Adjunct Professor/Associate Professor need professor support, other adjunct titles need at least Associate Professor support.</p>
+        </div>
+        <div class="card">
+          <h4><span class="zh">产业兼职 / 国际访问学者</span><span class="en">Industry adjuncts / International visiting academics</span></h4>
+          <p class="zh">产业兼职通常需 3 名领域专家推荐；Industry Associate Professor 需教授支持，Senior Industry Fellow 与 Industry Fellow 需 Associate Professor 支持。国际访问学者须说明领域内显著成就（如发表于 reputable academic journals），并提供随行家属姓名、关系与出生日期。</p>
+          <p class="en">Industry adjuncts normally need 3 domain-expert referees; Industry Associate Professor needs professor support, Senior Industry Fellow and Industry Fellow need Associate Professor support. Visiting academics must evidence distinction (e.g. publications in reputable academic journals) and provide accompanying family members’ names, relationships and dates of birth.</p>
+        </div>
+      </div>
+
+      <div class="callout warn">
+        <b><span class="zh">头衔使用规范</span><span class="en">Use of title</span></b>
+        <span class="zh">聘任期间应使用“荣誉前缀 + 适当头衔”，例如 <b>Visiting Associate Professor of RMIT University</b>。头衔不得用于私人获利，或用于与大学无关、非为大学利益的目的；访问学者头衔通常仅限关联/访问期间。Emeritus 作为单数、包容性、非性别化头衔使用。</span>
+        <span class="en">During the appointment, use the honorary prefix with the appropriate title, e.g. <b>Visiting Associate Professor of RMIT University</b>. Titles must not be used for private gain or for purposes unrelated to, or not in the interests of, the University. Visiting titles normally apply only for the period of the association/visit. “Emeritus” is used as a singular, inclusive, gender-neutral title.</span>
+      </div></div>
+  <div class="tri-block tri-vi" data-label="Tiếng Việt" lang="vi"><div class="eyebrow">04 · Titles &amp; Terms</div>
+      <h2>Chức danh, thời hạn và người giới thiệu</h2>
+      <p class="lede">Mỗi chức danh có thời hạn và đường phê duyệt khác nhau. Với học giả thỉnh giảng, mốc quan trọng là “3 tháng đến 2 năm”; các chức danh có thời hạn khác thường theo chu kỳ “3 năm + 3 năm”.</p>
+
+      <div class="table-wrap">
+        <table class="tbl">
+          <thead>
+            <tr><th>Nhóm</th><th>Chức danh thường gặp</th><th>Thời hạn</th><th>Phê duyệt</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><b>Danh dự (Emeritus)</b></td><td>Emeritus Professor</td><td>Theo Schedule 1; trang không nêu thời hạn cố định</td><td>Hội đồng chuyên trách (do Phó Hiệu trưởng chủ trì)</td></tr>
+            <tr><td><b>Danh dự</b></td><td>Honorary Professor / Associate Professor / Fellow</td><td>Lần đầu tối đa 3 năm; gia hạn tối đa 3 năm mỗi lần</td><td>Phó Hiệu trưởng phụ trách</td></tr>
+            <tr><td><b>Kiêm nhiệm học thuật</b></td><td>Adjunct Professor / Associate Professor / Senior Fellow / Fellow / Associate</td><td>Lần đầu tối đa 3 năm; gia hạn tối đa 3 năm mỗi lần</td><td>Phó Hiệu trưởng phụ trách</td></tr>
+            <tr><td><b>Kiêm nhiệm công nghiệp</b></td><td>Industry Associate Professor / Senior Industry Fellow / Industry Fellow</td><td>Lần đầu tối đa 3 năm; gia hạn tối đa 3 năm mỗi lần</td><td>Phó Hiệu trưởng phụ trách</td></tr>
+            <tr><td><b>Thỉnh giảng quốc tế</b></td><td>Visiting Academic / Visiting Scholar (ví dụ: Visiting Associate Professor)</td><td>3 tháng đến 2 năm mỗi lần</td><td>Phó Hiệu trưởng phụ trách (Việt Nam: Trưởng khoa/Giám đốc)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Yêu cầu về người giới thiệu (khoản 8)</h3>
+      <div class="grid two">
+        <div class="card">
+          <h4>Giáo sư Emeritus</h4>
+          <p>Ít nhất hai giáo sư đại học, bao gồm Phó Hiệu trưởng phụ trách; nếu người được đề cử là Phó Hiệu trưởng, cần một Phó Hiệu trưởng khác ủng hộ.</p>
+        </div>
+        <div class="card">
+          <h4>Honorary Professor / Associate Professor / Fellow</h4>
+          <p>Thông thường 3 người giới thiệu, trong đó 1 là giáo sư đại học (HE), Senior Educator (VE) hoặc Giám đốc nhân sự chuyên môn; miễn nếu đã làm việc tại RMIT trong 3 năm gần nhất; cần thêm ủng hộ của giáo sư/giảng viên cấp cao/giám đốc liên quan.</p>
+        </div>
+        <div class="card">
+          <h4>Chức danh kiêm nhiệm học thuật</h4>
+          <p>Thông thường 3 người giới thiệu bên ngoài, gồm 1 giáo sư; miễn nếu đã làm việc tại RMIT trong 3 năm gần nhất; Adjunct Professor/Associate Professor cần giáo sư ủng hộ, các chức danh kiêm nhiệm khác cần ít nhất Associate Professor ủng hộ.</p>
+        </div>
+        <div class="card">
+          <h4>Kiêm nhiệm công nghiệp / Học giả thỉnh giảng</h4>
+          <p>Kiêm nhiệm công nghiệp thường cần 3 chuyên gia trong lĩnh vực; Industry Associate Professor cần giáo sư ủng hộ, Senior Industry Fellow và Industry Fellow cần Associate Professor ủng hộ. Học giả thỉnh giảng phải chứng minh thành tựu nổi bật (ví dụ công bố trên tạp chí học thuật uy tín) và cung cấp tên, quan hệ, ngày sinh của người thân đi cùng.</p>
+        </div>
+      </div>
+
+      <div class="callout warn">
+        <b>Quy định sử dụng chức danh</b>
+        Trong thời gian bổ nhiệm, sử dụng tiền tố danh dự cùng chức danh phù hợp, ví dụ <b>Visiting Associate Professor of RMIT University</b>. Không dùng chức danh vì lợi ích cá nhân hoặc cho mục đích không liên quan đến Đại học hay không vì lợi ích của Đại học; chức danh thỉnh giảng thường chỉ áp dụng trong thời gian liên kết/thỉnh giảng. “Emeritus” được dùng ở dạng số ít, bao trùm và trung tính về giới.
+      </div></div>
+</section>
+<section id="process">
+  <div class="tri-block tri-zh" data-label="中文" lang="zh-CN"><div class="eyebrow">05 · Process</div>
       <h2><span class="zh">从提名到入职：六步流程</span><span class="en">From nomination to onboarding: six steps</span></h2>
       <p class="lede zh">整个流程由 RMIT 学院发起并主导；访问学者本人主要提供材料、配合核查、办理签证。红色数字对应程序中的关键节点。</p>
       <p class="lede en">The process is initiated and led by the RMIT area; the visiting scholar mainly supplies information, cooperates with checks and arranges the visa. The numbered steps map to the Procedure.</p>
@@ -676,12 +1041,83 @@ footer .fine{margin-top:10px;font-size:11.5px;line-height:1.7}
             <div class="meta"><span class="zh">主体：学院 + 被提名人</span><span class="en">Owner: area + nominee</span></div>
           </div>
         </div>
-      </div>
-    </section>
+      </div></div>
+  <div class="tri-block tri-en" data-label="English" lang="en"><div class="eyebrow">05 · Process</div>
+      <h2><span class="zh">从提名到入职：六步流程</span><span class="en">From nomination to onboarding: six steps</span></h2>
+      <p class="lede zh">整个流程由 RMIT 学院发起并主导；访问学者本人主要提供材料、配合核查、办理签证。红色数字对应程序中的关键节点。</p>
+      <p class="lede en">The process is initiated and led by the RMIT area; the visiting scholar mainly supplies information, cooperates with checks and arranges the visa. The numbered steps map to the Procedure.</p>
 
-    <!-- 06 TIMELINE -->
-    <section id="timeline">
-      <div class="eyebrow">06 · Timeline &amp; Renewal</div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">01</div>
+          <div class="body">
+            <h4><span class="zh">发起提名</span><span class="en">Nomination initiated</span></h4>
+            <p class="zh">由 Dean、Centre/Institute Director 或同等职位者支持，通过 Service Request 表单提交提名。</p>
+            <p class="en">Supported by a Dean, Centre/Institute Director or equivalent and submitted through a Service Request form.</p>
+            <div class="meta"><span class="zh">主体：RMIT 学院 / 中心</span><span class="en">Owner: RMIT area / centre</span></div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">02</div>
+          <div class="body">
+            <h4><span class="zh">准备四类材料</span><span class="en">Four attachment areas</span></h4>
+            <p class="zh">① 专业领域、资格匹配与 CV/LinkedIn；② 对学校/学院/portfolio 及大学的作用与收益、拟任职责（访问学者须说明访问目标或研究项目）；③ 所需设施与系统权限；④ 由学院承担的费用（签证、差旅、住宿等）。</p>
+            <p class="en">(1) Expertise, fit and CV/LinkedIn; (2) benefits to the school/centre/portfolio and University, and proposed duties (visiting academics state visit goals or research project); (3) facilities and systems access required; (4) costs borne by the area (visa, travel, accommodation, etc.).</p>
+            <div class="meta"><span class="zh">主体：提名学院 + 被提名人</span><span class="en">Owner: nominating area + nominee</span></div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">03</div>
+          <div class="body">
+            <h4><span class="zh">审批</span><span class="en">Approval</span></h4>
+            <p class="zh">荣誉、兼职、访问与 associate 头衔由相关 Deputy Vice-Chancellor 审批（越南校区为 Dean/Director）；Emeritus Professor 由专门委员会审批（Vice-Chancellor 主持，DVC 或 Academic Board Chair、以及一名具有学科专长的教授参加）。审批方可要求补充材料。</p>
+            <p class="en">Honorary, adjunct, visiting and associate titles are approved by the relevant DVC (Dean/Director in Vietnam); Emeritus Professor by a dedicated committee chaired by the Vice-Chancellor, with a DVC or Academic Board Chair and a professor with disciplinary expertise. Further information may be requested.</p>
+            <div class="meta"><span class="zh">主体：DVC / Emeritus 委员会</span><span class="en">Owner: DVC / Emeritus committee</span></div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">04</div>
+          <div class="body">
+            <h4><span class="zh">Offer 与背景核查</span><span class="en">Offer and checks</span></h4>
+            <p class="zh">People team 出具书面 offer，视情况包括任命性质、所在单位、期限、主管、职责、支持、权利义务、知识产权、签证/保险等特殊条件。核查可能包括警察检查、Working with Children Check、资格核验、澳大利亚工作权、制裁筛查等；接受文件须在开始前提交。</p>
+            <p class="en">People team issues a written offer covering, as applicable, the nature of appointment, organisational unit, term, supervisor, duties, support, rights and obligations, IP, and special conditions such as visa and insurance. Checks may include police, Working with Children, qualifications, Australian work rights and sanctions screening; acceptance must be submitted before the start date.</p>
+            <div class="meta"><span class="zh">主体：People team + 被提名人</span><span class="en">Owner: People team + nominee</span></div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">05</div>
+          <div class="body">
+            <h4><span class="zh">签证</span><span class="en">Visa</span></h4>
+            <p class="zh">国际访问学者最短任期 3 个月，以符合 RMIT 签证担保要求；不足 3 个月可走 Visiting Researcher IDM 流程，无需 RMIT 担保签证。签证费用由提出请求的学院承担；申请时需证明已购买综合健康保险；获签通知须在开始前提交 People team。</p>
+            <p class="en">The minimum term for an international visiting academic is 3 months to meet RMIT sponsorship requirements; shorter visits may use the Visiting Researcher IDM process without RMIT-sponsored visa. Visa costs are borne by the requesting area; comprehensive health insurance must be evidenced at application; the grant notice must reach People team before the start date.</p>
+            <div class="meta"><span class="zh">主体：被提名人 + 学院 + People team</span><span class="en">Owner: nominee + area + People team</span></div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">06</div>
+          <div class="body">
+            <h4><span class="zh">入职与合规</span><span class="en">Onboarding and compliance</span></h4>
+            <p class="zh">完成 RMIT 入职模块及与职责相关的合规模块；拥有 RMIT 邮箱者须完成信息治理、隐私与网络安全模块。获提供适当办公条件、设备与资源，可使用 RMIT 邮箱，并享有正式学术人员的图书馆权限。</p>
+            <p class="en">Complete RMIT induction and role-related compliance modules; those with an RMIT email must complete information governance, privacy and cybersecurity modules. Appropriate office accommodation, equipment and resources are provided where applicable, along with an RMIT email address and full library access as academic staff.</p>
+            <div class="meta"><span class="zh">主体：学院 + 被提名人</span><span class="en">Owner: area + nominee</span></div>
+          </div>
+        </div>
+      </div></div>
+  <div class="tri-block tri-vi" data-label="Tiếng Việt" lang="vi"><div class="eyebrow">05 · Process</div>
+      <h2>Từ đề cử đến hội nhập: sáu bước</h2>
+      <p class="lede">Toàn bộ quy trình do đơn vị RMIT khởi xướng và chủ trì; học giả thỉnh giảng chủ yếu cung cấp thông tin, phối hợp kiểm tra và thu xếp thị thực.</p>
+
+      <div class="steps">
+        <div class="step"><div class="num">01</div><div class="body"><h4>Khởi xướng đề cử</h4><p>Được Trưởng khoa, Giám đốc Trung tâm/Viện hoặc tương đương ủng hộ và gửi qua Phiếu yêu cầu dịch vụ (Service Request).</p><div class="meta">Chủ trì: đơn vị/trung tâm RMIT</div></div></div>
+        <div class="step"><div class="num">02</div><div class="body"><h4>Chuẩn bị bốn nhóm tài liệu</h4><p>(1) Lĩnh vực chuyên môn, mức độ phù hợp và CV/LinkedIn; (2) lợi ích đối với trường/khoa/đơn vị và Đại học, nhiệm vụ đề xuất (học giả thỉnh giảng nêu mục tiêu chuyến đi hoặc dự án nghiên cứu); (3) cơ sở vật chất và quyền truy cập hệ thống cần thiết; (4) chi phí do đơn vị chịu (thị thực, đi lại, lưu trú, v.v.).</p><div class="meta">Chủ trì: đơn vị đề cử + người được đề cử</div></div></div>
+        <div class="step"><div class="num">03</div><div class="body"><h4>Phê duyệt</h4><p>Các chức danh danh dự, kiêm nhiệm, thỉnh giảng và associate do Phó Hiệu trưởng phụ trách phê duyệt (Việt Nam: Trưởng khoa/Giám đốc); Giáo sư Emeritus do hội đồng chuyên trách phê duyệt (Phó Hiệu trưởng chủ trì, cùng Phó Hiệu trưởng hoặc Chủ tịch Hội đồng Học thuật và một giáo sư có chuyên môn). Có thể yêu cầu bổ sung thông tin.</p><div class="meta">Chủ trì: Phó Hiệu trưởng / Hội đồng Emeritus</div></div></div>
+        <div class="step"><div class="num">04</div><div class="body"><h4>Thư mời và kiểm tra lý lịch</h4><p>Bộ phận Nhân sự (People team) gửi thư mời bằng văn bản, bao gồm (tùy trường hợp) tính chất bổ nhiệm, đơn vị, thời hạn, người phụ trách, nhiệm vụ, hỗ trợ, quyền và nghĩa vụ, sở hữu trí tuệ và các điều kiện đặc biệt về thị thực/bảo hiểm. Có thể kiểm tra lý lịch, kiểm tra làm việc với trẻ em, xác minh bằng cấp, quyền làm việc tại Úc và sàng lọc trừng phạt; văn bản chấp thuận phải được gửi trước ngày bắt đầu.</p><div class="meta">Chủ trì: People team + người được đề cử</div></div></div>
+        <div class="step"><div class="num">05</div><div class="body"><h4>Thị thực</h4><p>Thời hạn tối thiểu của học giả thỉnh giảng quốc tế là 3 tháng để đáp ứng yêu cầu bảo lãnh thị thực của RMIT; trường hợp dưới 3 tháng có thể theo quy trình Visiting Researcher IDM, không cần thị thực do RMIT bảo lãnh. Chi phí thị thực do đơn vị yêu cầu chịu; phải chứng minh bảo hiểm y tế toàn diện khi xin thị thực; thông báo cấp thị thực phải được gửi cho People team trước ngày bắt đầu.</p><div class="meta">Chủ trì: người được đề cử + đơn vị + People team</div></div></div>
+        <div class="step"><div class="num">06</div><div class="body"><h4>Hội nhập và tuân thủ</h4><p>Hoàn thành mô-đun hội nhập của RMIT và các mô-đun tuân thủ liên quan đến nhiệm vụ; người có email RMIT phải hoàn thành mô-đun quản trị thông tin, quyền riêng tư và an ninh mạng. Được cung cấp chỗ làm việc, thiết bị và nguồn lực phù hợp; có email RMIT và quyền truy cập thư viện đầy đủ như nhân viên học thuật.</p><div class="meta">Chủ trì: đơn vị + người được đề cử</div></div></div>
+      </div></div>
+</section>
+<section id="timeline">
+  <div class="tri-block tri-zh" data-label="中文" lang="zh-CN"><div class="eyebrow">06 · Timeline &amp; Renewal</div>
       <h2><span class="zh">期限管理与到期提醒</span><span class="en">Managing terms and expiry</span></h2>
       <p class="lede zh">访问学者每次 3 个月至 2 年；其他固定期限头衔按 3 年一期续期。到期前 90、45、10 天会发出提醒，延期应尽早提出。</p>
       <p class="lede en">Visiting academics are appointed for 3 months to 2 years; other fixed-term titles renew in 3-year terms. Reminders are issued 90, 45 and 10 days before expiry; extension requests should be lodged early.</p>
@@ -723,12 +1159,81 @@ footer .fine{margin-top:10px;font-size:11.5px;line-height:1.7}
           <p class="zh">若荣誉聘任者成为大学雇员，荣誉聘任在雇佣期间暂停；雇佣结束后可通过 Service Request 恢复，无需 CV、新推荐或支持。固定期限荣誉聘任自政策批准日起转为过渡性聘任，直至原定到期日；2022 年 9 月持有 Vice-Chancellor’s Innovation Professor 头衔者，可申请额外一个任期，最长 6 年。</p>
           <p class="en">If an honorary appointee becomes an employee, the honorary appointment pauses during employment and can be restored afterwards by Service Request without a CV, new referees or support. Fixed-term honorary appointments transition from the approval date until their original end date; holders of the Vice-Chancellor’s Innovation Professor title as at September 2022 may seek one additional term of up to 6 years.</p>
         </div>
-      </div>
-    </section>
+      </div></div>
+  <div class="tri-block tri-en" data-label="English" lang="en"><div class="eyebrow">06 · Timeline &amp; Renewal</div>
+      <h2><span class="zh">期限管理与到期提醒</span><span class="en">Managing terms and expiry</span></h2>
+      <p class="lede zh">访问学者每次 3 个月至 2 年；其他固定期限头衔按 3 年一期续期。到期前 90、45、10 天会发出提醒，延期应尽早提出。</p>
+      <p class="lede en">Visiting academics are appointed for 3 months to 2 years; other fixed-term titles renew in 3-year terms. Reminders are issued 90, 45 and 10 days before expiry; extension requests should be lodged early.</p>
 
-    <!-- 07 RIGHTS -->
-    <section id="rights">
-      <div class="eyebrow">07 · Rights &amp; Obligations</div>
+      <div class="timeline">
+        <div class="tl"><div class="dot">90</div><div><div class="d">90 <span class="zh">天</span><span class="en">days</span></div><div class="l"><span class="zh">首次到期提醒</span><span class="en">First expiry notice</span></div></div></div>
+        <div class="tl"><div class="dot">45</div><div><div class="d">45 <span class="zh">天</span><span class="en">days</span></div><div class="l"><span class="zh">第二次提醒</span><span class="en">Second notice</span></div></div></div>
+        <div class="tl"><div class="dot">10</div><div><div class="d">10 <span class="zh">天</span><span class="en">days</span></div><div class="l"><span class="zh">最后提醒</span><span class="en">Final notice</span></div></div></div>
+        <div class="tl"><div class="dot">0</div><div><div class="d"><span class="zh">到期</span><span class="en">Expiry</span></div><div class="l"><span class="zh">未续期则任命终止</span><span class="en">Appointment ends if not renewed</span></div></div></div>
+      </div>
+
+      <div class="bars">
+        <div class="bar-row">
+          <div class="label"><b><span class="zh">国际访问学者</span><span class="en">Visiting academic</span></b><span class="zh">每次访问</span><span class="en">per visit</span></div>
+          <div class="track"><div class="fill" style="width:46%">3 – 24 <span class="zh">个月</span><span class="en">months</span></div></div>
+        </div>
+        <div class="bar-row">
+          <div class="label"><b><span class="zh">荣誉 / 兼职 / 产业兼职</span><span class="en">Honorary / adjunct / industry</span></b><span class="zh">首次 + 续期</span><span class="en">initial + renewal</span></div>
+          <div class="track"><div class="fill teal" style="width:62%">3 + 3 <span class="zh">年</span><span class="en">years</span></div></div>
+        </div>
+        <div class="bar-row">
+          <div class="label"><b><span class="zh">延期申请</span><span class="en">Extension request</span></b><span class="zh">建议提前</span><span class="en">recommended</span></div>
+          <div class="track"><div class="fill gold" style="width:22%">≥ 3 <span class="zh">个月</span><span class="en">months</span></div></div>
+        </div>
+        <div class="bar-row">
+          <div class="label"><b><span class="zh">重新提名免推荐</span><span class="en">Reappointment referee waiver</span></b><span class="zh">中断少于</span><span class="en">gap under</span></div>
+          <div class="track"><div class="fill blue" style="width:18%">&lt; 3 <span class="zh">个月</span><span class="en">months</span></div></div>
+        </div>
+      </div>
+
+      <div class="grid two" style="margin-top:16px">
+        <div class="card">
+          <h4><span class="zh">延期怎么做</span><span class="en">How to extend</span></h4>
+          <p class="zh">通过 Service Request 在当前任期届满前提出，建议至少提前 3 个月；附说明：学院已实现的预期收益、职责或条件的变化。获批后按 offer 与接受程序办理。访问学者在已达最长签证期时除外。</p>
+          <p class="en">Submit a Service Request before the current term ends, preferably at least 3 months ahead, with a statement of benefits realised and any changes to duties or conditions. If approved, the offer and acceptance process applies. Visiting academics at the maximum visa period are excluded.</p>
+        </div>
+        <div class="card">
+          <h4><span class="zh">身份转换与过渡</span><span class="en">Transitions</span></h4>
+          <p class="zh">若荣誉聘任者成为大学雇员，荣誉聘任在雇佣期间暂停；雇佣结束后可通过 Service Request 恢复，无需 CV、新推荐或支持。固定期限荣誉聘任自政策批准日起转为过渡性聘任，直至原定到期日；2022 年 9 月持有 Vice-Chancellor’s Innovation Professor 头衔者，可申请额外一个任期，最长 6 年。</p>
+          <p class="en">If an honorary appointee becomes an employee, the honorary appointment pauses during employment and can be restored afterwards by Service Request without a CV, new referees or support. Fixed-term honorary appointments transition from the approval date until their original end date; holders of the Vice-Chancellor’s Innovation Professor title as at September 2022 may seek one additional term of up to 6 years.</p>
+        </div>
+      </div></div>
+  <div class="tri-block tri-vi" data-label="Tiếng Việt" lang="vi"><div class="eyebrow">06 · Timeline &amp; Renewal</div>
+      <h2>Quản lý thời hạn và gia hạn</h2>
+      <p class="lede">Học giả thỉnh giảng được bổ nhiệm 3 tháng đến 2 năm mỗi lần; các chức danh có thời hạn khác gia hạn theo chu kỳ 3 năm. Hệ thống gửi nhắc nhở trước 90, 45 và 10 ngày; nên nộp yêu cầu gia hạn sớm.</p>
+
+      <div class="timeline">
+        <div class="tl"><div class="dot">90</div><div><div class="d">90 ngày</div><div class="l">Nhắc nhở lần đầu</div></div></div>
+        <div class="tl"><div class="dot">45</div><div><div class="d">45 ngày</div><div class="l">Nhắc nhở lần hai</div></div></div>
+        <div class="tl"><div class="dot">10</div><div><div class="d">10 ngày</div><div class="l">Nhắc nhở cuối</div></div></div>
+        <div class="tl"><div class="dot">0</div><div><div class="d">Hết hạn</div><div class="l">Chấm dứt nếu không gia hạn</div></div></div>
+      </div>
+
+      <div class="bars">
+        <div class="bar-row"><div class="label"><b>Học giả thỉnh giảng</b>mỗi lần</div><div class="track"><div class="fill" style="width:46%">3 – 24 tháng</div></div></div>
+        <div class="bar-row"><div class="label"><b>Danh dự / kiêm nhiệm</b>lần đầu + gia hạn</div><div class="track"><div class="fill teal" style="width:62%">3 + 3 năm</div></div></div>
+        <div class="bar-row"><div class="label"><b>Yêu cầu gia hạn</b>khuyến nghị trước</div><div class="track"><div class="fill gold" style="width:22%">≥ 3 tháng</div></div></div>
+        <div class="bar-row"><div class="label"><b>Miễn người giới thiệu khi tái đề cử</b>gián đoạn dưới</div><div class="track"><div class="fill blue" style="width:18%">&lt; 3 tháng</div></div></div>
+      </div>
+
+      <div class="grid two" style="margin-top:16px">
+        <div class="card">
+          <h4>Cách gia hạn</h4>
+          <p>Gửi Phiếu yêu cầu dịch vụ trước khi hết hạn hiện tại, khuyến nghị ít nhất 3 tháng; kèm giải trình về lợi ích đã đạt được và thay đổi (nếu có) về nhiệm vụ hoặc điều kiện. Nếu được phê duyệt, áp dụng quy trình thư mời và chấp thuận. Học giả thỉnh giảng đã đạt thời hạn thị thực tối đa không thuộc trường hợp này.</p>
+        </div>
+        <div class="card">
+          <h4>Chuyển đổi và điều khoản chuyển tiếp</h4>
+          <p>Nếu người được bổ nhiệm danh dự trở thành nhân viên, bổ nhiệm danh dự tạm dừng trong thời gian làm việc và có thể được khôi phục sau đó qua Phiếu yêu cầu dịch vụ mà không cần CV, người giới thiệu mới hoặc văn bản ủng hộ. Các bổ nhiệm danh dự có thời hạn chuyển tiếp từ ngày chính sách được phê duyệt đến ngày hết hạn ban đầu; người giữ chức danh Vice-Chancellor’s Innovation Professor tính đến tháng 9/2022 có thể đề nghị thêm một nhiệm kỳ, tối đa 6 năm.</p>
+        </div>
+      </div></div>
+</section>
+<section id="rights">
+  <div class="tri-block tri-zh" data-label="中文" lang="zh-CN"><div class="eyebrow">07 · Rights &amp; Obligations</div>
       <h2><span class="zh">能获得什么，需要遵守什么</span><span class="en">What you receive, what you must observe</span></h2>
       <p class="lede zh">荣誉聘任提供的是“身份 + 资源 + 保障”，不是薪酬。权利与义务在政策中写得相当具体，访问学者尤其要关注保险、知识产权和利益冲突。</p>
       <p class="lede en">An honorary appointment provides status, resources and cover — not remuneration. The Policy is specific about rights and obligations; visiting scholars should pay particular attention to insurance, IP and conflicts of interest.</p>
@@ -776,12 +1281,76 @@ footer .fine{margin-top:10px;font-size:11.5px;line-height:1.7}
         <b><span class="zh">职责范围</span><span class="en">Contribution areas</span></b>
         <span class="zh">职责由个人与相关经理/主管协商并写入提名，通常落在三类：学习与教学、研究与学术、领导与参与。可包括参与研究合作、贡献署名大学的成果、联合指导研究生、发展产业与社区关系、代表大学参加论坛、公共知识传播、师生交流与指导等。荣誉聘任者不得成为大学任何机构成员，除非经 co-option；头衔含 Professor 者享有教授礼遇及典礼位次。</span>
         <span class="en">Duties are agreed with the relevant manager/supervisor and set out in the nomination, typically across learning and teaching, research and scholarship, and leadership and engagement. Examples include research collaboration, University-attributed outputs, co-supervision, industry and community relationships, representing RMIT at forums, public knowledge dissemination, and staff/student exchange or mentoring. Honorary appointees cannot be members of University bodies unless co-opted; professorial titles carry ceremonial precedence.</span>
-      </div>
-    </section>
+      </div></div>
+  <div class="tri-block tri-en" data-label="English" lang="en"><div class="eyebrow">07 · Rights &amp; Obligations</div>
+      <h2><span class="zh">能获得什么，需要遵守什么</span><span class="en">What you receive, what you must observe</span></h2>
+      <p class="lede zh">荣誉聘任提供的是“身份 + 资源 + 保障”，不是薪酬。权利与义务在政策中写得相当具体，访问学者尤其要关注保险、知识产权和利益冲突。</p>
+      <p class="lede en">An honorary appointment provides status, resources and cover — not remuneration. The Policy is specific about rights and obligations; visiting scholars should pay particular attention to insurance, IP and conflicts of interest.</p>
 
-    <!-- 08 CHECKLIST -->
-    <section id="checklist">
-      <div class="eyebrow">08 · Checklist</div>
+      <div class="grid three" style="margin-top:18px">
+        <div class="card">
+          <div class="icon teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/></svg></div>
+          <h3><span class="zh">设施与系统</span><span class="en">Facilities and systems</span></h3>
+          <p class="zh">相关经理在适用情况下提供适当的实体办公条件、设备和资源；可获 RMIT 邮箱，并享有正式学术人员的图书馆完整权限。</p>
+          <p class="en">The relevant manager provides appropriate physical accommodation, equipment and resources where applicable; an RMIT email address and full library access as academic staff.</p>
+        </div>
+        <div class="card">
+          <div class="icon gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.4 8.3-8 9-4.6-.7-8-4-8-9V7l8-4z"/></svg></div>
+          <h3><span class="zh">保险保障</span><span class="en">Insurance cover</span></h3>
+          <p class="zh">不因荣誉身份享受工伤保险；在从事 RMIT 批准活动期间，受个人意外、公共责任及职业赔偿保险保障。事故或事件须向经理/主管报告并录入大学事件与危险报告系统。</p>
+          <p class="en">No workers compensation on the honorary basis; personal accident, public liability and professional indemnity cover apply during approved RMIT activities. Incidents must be reported to the manager/supervisor and entered in the University’s incident and hazard system.</p>
+        </div>
+        <div class="card">
+          <div class="icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 8l7-4 7 4M5 8v8l7 4 7-4V8"/></svg></div>
+          <h3><span class="zh">知识产权</span><span class="en">Intellectual property</span></h3>
+          <p class="zh">聘任期间为大学项目创作的材料，知识产权归大学所有，或按大学与外部资助方的协议处理。</p>
+          <p class="en">IP in materials created for University projects during the appointment belongs to the University, or is dealt with under agreements with external funders.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h6"/></svg></div>
+          <h3><span class="zh">行为与合规义务</span><span class="en">Conduct and compliance</span></h3>
+          <p class="zh">须遵守 Code of Conduct，以及利益冲突、信息治理、知识产权、Child Safe 等政策；涉及儿童相关工作须满足 Working with Children Check 要求。</p>
+          <p class="en">Comply with the Code of Conduct and the Conflict of Interest, Information Governance, IP and Child Safe policies; child-related work requires a Working with Children Check.</p>
+        </div>
+        <div class="card">
+          <div class="icon teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M12 3v18"/><circle cx="12" cy="12" r="9"/></svg></div>
+          <h3><span class="zh">差旅与生活费用</span><span class="en">Travel and living costs</span></h3>
+          <p class="zh">经相关经理事先同意，可报销履行大学相关活动产生的合理差旅及生活费用；安排须写入推荐提案，并符合适用的移民要求。</p>
+          <p class="en">With prior manager approval, reasonable travel and living costs for University-related activities may be reimbursed; the arrangement must be in the nomination and comply with applicable immigration requirements.</p>
+        </div>
+        <div class="card">
+          <div class="icon gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h6M9 16h4"/></svg></div>
+          <h3><span class="zh">终止与撤回头衔</span><span class="en">Termination and withdrawal</span></h3>
+          <p class="zh">若继续聘任不符合大学最佳利益，批准权限可终止聘任；正式结束日期前终止的，将逐案评估并依聘任函条件处理。违反政策或损害大学声誉的行为，可能导致撤回头衔和/或关系。</p>
+          <p class="en">The approval authority may terminate if continued appointment is not in the University’s best interests; early termination is assessed case by case under the offer terms. Breach or conduct likely to harm the University’s reputation may lead to withdrawal of the title and/or relationship.</p>
+        </div>
+      </div>
+
+      <div class="callout info">
+        <b><span class="zh">职责范围</span><span class="en">Contribution areas</span></b>
+        <span class="zh">职责由个人与相关经理/主管协商并写入提名，通常落在三类：学习与教学、研究与学术、领导与参与。可包括参与研究合作、贡献署名大学的成果、联合指导研究生、发展产业与社区关系、代表大学参加论坛、公共知识传播、师生交流与指导等。荣誉聘任者不得成为大学任何机构成员，除非经 co-option；头衔含 Professor 者享有教授礼遇及典礼位次。</span>
+        <span class="en">Duties are agreed with the relevant manager/supervisor and set out in the nomination, typically across learning and teaching, research and scholarship, and leadership and engagement. Examples include research collaboration, University-attributed outputs, co-supervision, industry and community relationships, representing RMIT at forums, public knowledge dissemination, and staff/student exchange or mentoring. Honorary appointees cannot be members of University bodies unless co-opted; professorial titles carry ceremonial precedence.</span>
+      </div></div>
+  <div class="tri-block tri-vi" data-label="Tiếng Việt" lang="vi"><div class="eyebrow">07 · Rights &amp; Obligations</div>
+      <h2>Quyền lợi và nghĩa vụ</h2>
+      <p class="lede">Bổ nhiệm danh dự mang lại tư cách, nguồn lực và bảo hiểm — không phải thù lao. Chính sách quy định khá cụ thể về quyền và nghĩa vụ; học giả thỉnh giảng nên đặc biệt lưu ý bảo hiểm, sở hữu trí tuệ và xung đột lợi ích.</p>
+
+      <div class="grid three" style="margin-top:18px">
+        <div class="card"><div class="icon teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/></svg></div><h3>Cơ sở vật chất và hệ thống</h3><p>Người phụ trách cung cấp chỗ làm việc, thiết bị và nguồn lực phù hợp khi áp dụng; có email RMIT và quyền truy cập thư viện đầy đủ như nhân viên học thuật.</p></div>
+        <div class="card"><div class="icon gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.4 8.3-8 9-4.6-.7-8-4-8-9V7l8-4z"/></svg></div><h3>Bảo hiểm</h3><p>Không có bảo hiểm tai nạn lao động theo tư cách danh dự; trong các hoạt động được RMIT phê duyệt, có bảo hiểm tai nạn cá nhân, trách nhiệm công cộng và trách nhiệm nghề nghiệp. Sự cố phải được báo cho người phụ trách và nhập vào hệ thống báo cáo sự cố của Đại học.</p></div>
+        <div class="card"><div class="icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 8l7-4 7 4M5 8v8l7 4 7-4V8"/></svg></div><h3>Sở hữu trí tuệ</h3><p>Tài liệu được tạo ra cho các dự án của Đại học trong thời gian bổ nhiệm thuộc sở hữu của Đại học, hoặc được xử lý theo thỏa thuận giữa Đại học và nhà tài trợ bên ngoài.</p></div>
+        <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h6"/></svg></div><h3>Ứng xử và tuân thủ</h3><p>Tuân thủ Quy tắc ứng xử và các chính sách về xung đột lợi ích, quản trị thông tin, sở hữu trí tuệ, an toàn trẻ em; công việc liên quan đến trẻ em phải đáp ứng yêu cầu Working with Children Check.</p></div>
+        <div class="card"><div class="icon teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M12 3v18"/><circle cx="12" cy="12" r="9"/></svg></div><h3>Chi phí đi lại và sinh hoạt</h3><p>Với sự đồng ý trước của người phụ trách, có thể hoàn trả chi phí đi lại và sinh hoạt hợp lý cho các hoạt động liên quan đến Đại học; thỏa thuận phải được nêu trong đề cử và tuân thủ quy định nhập cư.</p></div>
+        <div class="card"><div class="icon gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h6M9 16h4"/></svg></div><h3>Chấm dứt và thu hồi chức danh</h3><p>Nếu việc bổ nhiệm tiếp tục không vì lợi ích tốt nhất của Đại học, cơ quan có thẩm quyền có thể chấm dứt; chấm dứt trước ngày kết thúc chính thức được đánh giá theo từng trường hợp và theo điều kiện của thư mời. Vi phạm hoặc hành vi gây tổn hại uy tín Đại học có thể dẫn đến thu hồi chức danh và/hoặc quan hệ.</p></div>
+      </div>
+
+      <div class="callout info">
+        <b>Phạm vi nhiệm vụ</b>
+        Nhiệm vụ được thỏa thuận với người phụ trách và nêu trong đề cử, thường thuộc ba lĩnh vực: học tập và giảng dạy; nghiên cứu và học thuật; lãnh đạo và gắn kết. Ví dụ: hợp tác nghiên cứu, công bố gắn tên Đại học, đồng hướng dẫn nghiên cứu sinh, phát triển quan hệ với doanh nghiệp và cộng đồng, đại diện RMIT tại diễn đàn, phổ biến tri thức công cộng, trao đổi và hướng dẫn nhân viên/sinh viên. Người được bổ nhiệm danh dự không được là thành viên của các cơ quan Đại học trừ khi được đồng chọn (co-option); chức danh có “Professor” được hưởng ưu tiên nghi lễ.
+      </div></div>
+</section>
+<section id="checklist">
+  <div class="tri-block tri-zh" data-label="中文" lang="zh-CN"><div class="eyebrow">08 · Checklist</div>
       <h2><span class="zh">提名与到校材料清单</span><span class="en">Nomination and arrival checklist</span></h2>
       <p class="lede zh">可直接勾选使用（状态保存在本机浏览器）。前九项服务于提名，其余各项服务于签证、开始与到校。</p>
       <p class="lede en">Tick as you go (state is saved in this browser). The first nine support nomination; the remaining items cover visa, start and arrival.</p>
@@ -801,12 +1370,51 @@ footer .fine{margin-top:10px;font-size:11.5px;line-height:1.7}
         <label class="check"><input type="checkbox"><span><span class="stage"><span class="zh">开始前</span><span class="en">Before start</span></span><span class="zh">签证获批通知提交 People team</span><span class="en">Visa grant notice provided to People team</span></span></label>
         <label class="check"><input type="checkbox"><span><span class="stage"><span class="zh">到校后</span><span class="en">On arrival</span></span><span class="zh">完成入职与信息治理/隐私/网络安全模块</span><span class="en">Complete induction and governance/privacy/cyber modules</span></span></label>
         <label class="check"><input type="checkbox"><span><span class="stage"><span class="zh">到校后</span><span class="en">On arrival</span></span><span class="zh">确认邮箱、图书馆权限与办公资源</span><span class="en">Confirm email, library access and workspace</span></span></label>
-      </div>
-    </section>
+      </div></div>
+  <div class="tri-block tri-en" data-label="English" lang="en"><div class="eyebrow">08 · Checklist</div>
+      <h2><span class="zh">提名与到校材料清单</span><span class="en">Nomination and arrival checklist</span></h2>
+      <p class="lede zh">可直接勾选使用（状态保存在本机浏览器）。前九项服务于提名，其余各项服务于签证、开始与到校。</p>
+      <p class="lede en">Tick as you go (state is saved in this browser). The first nine support nomination; the remaining items cover visa, start and arrival.</p>
 
-    <!-- 09 PRACTICAL -->
-    <section id="practical">
-      <div class="eyebrow">09 · For CSC Scholars</div>
+      <div class="checklist">
+        <label class="check"><input type="checkbox"><span><span class="stage"><span class="zh">提名</span><span class="en">Nomination</span></span><span class="zh">CV 或 LinkedIn 等职业背景材料</span><span class="en">CV or LinkedIn / professional background</span></span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage"><span class="zh">提名</span><span class="en">Nomination</span></span><span class="zh">专业领域与资格匹配说明</span><span class="en">Statement of expertise and eligibility</span></span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage"><span class="zh">提名</span><span class="en">Nomination</span></span><span class="zh">对学院/大学的作用与收益</span><span class="en">Benefits to the area and University</span></span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage"><span class="zh">提名</span><span class="en">Nomination</span></span><span class="zh">拟任职责；访问目标或研究项目</span><span class="en">Proposed duties; visit goals or research project</span></span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage"><span class="zh">提名</span><span class="en">Nomination</span></span><span class="zh">所需设施与系统权限</span><span class="en">Facilities and systems access required</span></span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage"><span class="zh">提名</span><span class="en">Nomination</span></span><span class="zh">学院承担的费用（签证、差旅、住宿）</span><span class="en">Area-borne costs (visa, travel, accommodation)</span></span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage"><span class="zh">提名</span><span class="en">Nomination</span></span><span class="zh">推荐人（通常 3 份，含教授）</span><span class="en">Referees (normally 3, including a professor)</span></span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage"><span class="zh">提名</span><span class="en">Nomination</span></span><span class="zh">领域内显著成就说明（访问学者）</span><span class="en">Evidence of distinction (visiting academics)</span></span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage"><span class="zh">提名</span><span class="en">Nomination</span></span><span class="zh">随行家属姓名、关系与出生日期</span><span class="en">Accompanying family names, relationships, DOB</span></span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage"><span class="zh">开始前</span><span class="en">Before start</span></span><span class="zh">签署并提交 offer 接受文件</span><span class="en">Signed acceptance of offer submitted</span></span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage"><span class="zh">签证</span><span class="en">Visa</span></span><span class="zh">综合健康保险（申请签证时）</span><span class="en">Comprehensive health insurance (with visa application)</span></span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage"><span class="zh">开始前</span><span class="en">Before start</span></span><span class="zh">签证获批通知提交 People team</span><span class="en">Visa grant notice provided to People team</span></span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage"><span class="zh">到校后</span><span class="en">On arrival</span></span><span class="zh">完成入职与信息治理/隐私/网络安全模块</span><span class="en">Complete induction and governance/privacy/cyber modules</span></span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage"><span class="zh">到校后</span><span class="en">On arrival</span></span><span class="zh">确认邮箱、图书馆权限与办公资源</span><span class="en">Confirm email, library access and workspace</span></span></label>
+      </div></div>
+  <div class="tri-block tri-vi" data-label="Tiếng Việt" lang="vi"><div class="eyebrow">08 · Checklist</div>
+      <h2>Danh mục kiểm tra khi đề cử và khi đến</h2>
+      <p class="lede">Có thể đánh dấu trực tiếp (trạng thái được lưu trên trình duyệt). Chín mục đầu phục vụ đề cử; các mục còn lại phục vụ thị thực, khởi hành và ngày đến.</p>
+
+      <div class="checklist">
+        <label class="check"><input type="checkbox"><span><span class="stage">Đề cử</span>CV hoặc LinkedIn / hồ sơ chuyên môn</span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage">Đề cử</span>Giải trình lĩnh vực chuyên môn và mức độ phù hợp</span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage">Đề cử</span>Lợi ích đối với đơn vị và Đại học</span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage">Đề cử</span>Nhiệm vụ đề xuất; mục tiêu chuyến đi hoặc dự án nghiên cứu</span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage">Đề cử</span>Cơ sở vật chất và quyền truy cập hệ thống cần thiết</span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage">Đề cử</span>Chi phí do đơn vị chịu (thị thực, đi lại, lưu trú)</span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage">Đề cử</span>Người giới thiệu (thông thường 3, gồm một giáo sư)</span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage">Đề cử</span>Minh chứng thành tựu nổi bật (học giả thỉnh giảng)</span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage">Đề cử</span>Tên, quan hệ, ngày sinh của người thân đi cùng</span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage">Trước khi bắt đầu</span>Văn bản chấp thuận thư mời đã ký và gửi</span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage">Thị thực</span>Bảo hiểm y tế toàn diện (khi xin thị thực)</span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage">Trước khi bắt đầu</span>Thông báo cấp thị thực đã gửi People team</span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage">Khi đến</span>Hoàn thành mô-đun hội nhập và quản trị thông tin/quyền riêng tư/an ninh mạng</span></label>
+        <label class="check"><input type="checkbox"><span><span class="stage">Khi đến</span>Xác nhận email, quyền thư viện và nơi làm việc</span></label>
+      </div></div>
+</section>
+<section id="practical">
+  <div class="tri-block tri-zh" data-label="中文" lang="zh-CN"><div class="eyebrow">09 · For CSC Scholars</div>
       <h2><span class="zh">结合 CSC 访问学者场景的八点提示</span><span class="en">Eight practical notes for CSC visiting scholars</span></h2>
       <p class="lede zh">以下为把政策条款落到实际操作上的建议，不替代 RMIT 的正式答复。</p>
       <p class="lede en">These notes translate the provisions into practice; they do not replace formal advice from RMIT.</p>
@@ -826,12 +1434,50 @@ footer .fine{margin-top:10px;font-size:11.5px;line-height:1.7}
         <b><span class="zh">重要提示</span><span class="en">Important</span></b>
         <span class="zh">本页是学习与沟通用的双语摘要，不构成法律、移民或人事建议。所有期限、资格与流程以 RMIT 官方英文原文及 People team 的书面确认为准。</span>
         <span class="en">This page is a bilingual summary for study and communication, not legal, immigration or HR advice. All terms, eligibility and processes are governed by RMIT’s official English text and written confirmation from People team.</span>
-      </div>
-    </section>
+      </div></div>
+  <div class="tri-block tri-en" data-label="English" lang="en"><div class="eyebrow">09 · For CSC Scholars</div>
+      <h2><span class="zh">结合 CSC 访问学者场景的八点提示</span><span class="en">Eight practical notes for CSC visiting scholars</span></h2>
+      <p class="lede zh">以下为把政策条款落到实际操作上的建议，不替代 RMIT 的正式答复。</p>
+      <p class="lede en">These notes translate the provisions into practice; they do not replace formal advice from RMIT.</p>
 
-    <!-- 10 GLOSSARY -->
-    <section id="glossary">
-      <div class="eyebrow">10 · Glossary</div>
+      <div class="grid two" style="margin-top:18px">
+        <div class="card"><h4><span class="zh">① 期限要匹配</span><span class="en">① Match the term</span></h4><p class="zh">CSC 的 12 个月访问正好落在 RMIT 访问学者 3 个月–2 年的区间内；邀请信、提名表与签证申请上的起止日期应保持一致。</p><p class="en">A 12-month CSC visit fits within RMIT’s 3-month to 2-year visiting range; keep the dates consistent across the invitation, nomination and visa application.</p></div>
+        <div class="card"><h4><span class="zh">② 明确“无薪酬”身份</span><span class="en">② Make the unpaid status clear</span></h4><p class="zh">荣誉聘任不是雇佣关系，RMIT 不发工资，也不承担工伤保险。提名人应说明费用来源（CSC 资助）与学院承担部分，避免与 482 担保路径混淆。</p><p class="en">An honorary appointment is not employment: RMIT pays no salary and provides no workers compensation. The nomination should state funding (CSC) and any area-borne costs, avoiding confusion with the 482 sponsorship route.</p></div>
+        <div class="card"><h4><span class="zh">③ 签证预留时间</span><span class="en">③ Allow visa lead time</span></h4><p class="zh">RMIT 担保要求访问期至少 3 个月；申请时需健康保险；获签通知必须在开始前提交 People team。建议在拟开始日期前留出充足时间。</p><p class="en">RMIT sponsorship requires a visit of at least 3 months; health insurance is needed at application; the grant notice must reach People team before the start. Allow ample lead time before the intended start date.</p></div>
+        <div class="card"><h4><span class="zh">④ 访问签证不得有偿工作</span><span class="en">④ No paid work on a visitor visa</span></h4><p class="zh">持访问签证的国际访问学者不得从事任何有偿工作，除非事先申请并获批变更签证条件。CSC 资助不属于 RMIT 薪酬，但仍应按签证条款行事。</p><p class="en">International visiting academics on a visitor visa must not undertake paid work unless a visa condition change is applied for and approved. CSC funding is not RMIT remuneration, but visa conditions still apply.</p></div>
+        <div class="card"><h4><span class="zh">⑤ 提名由导师/学院发起</span><span class="en">⑤ The host area initiates</span></h4><p class="zh">提名须由 Dean / Centre Director 支持并经 DVC 批准；访问学者本人应与合作导师确认提名进度、材料与费用安排。</p><p class="en">Nominations require Dean / Centre Director support and DVC approval; the scholar should confirm progress, materials and costs with the host supervisor.</p></div>
+        <div class="card"><h4><span class="zh">⑥ 到校后先办合规</span><span class="en">⑥ Compliance first on arrival</span></h4><p class="zh">尽快完成入职模块、信息治理/隐私/网络安全模块，确认 RMIT 邮箱、图书馆权限和办公资源；发生事故或事件及时报告。</p><p class="en">Complete induction and information governance/privacy/cyber modules early; confirm RMIT email, library access and workspace; report incidents promptly.</p></div>
+        <div class="card"><h4><span class="zh">⑦ 记住 90/45/10</span><span class="en">⑦ Remember 90/45/10</span></h4><p class="zh">到期前 90、45、10 天会收到提醒。若需延期，应在届满前通过 Service Request 提出，最好提前 3 个月，并说明已实现的收益与职责变化。</p><p class="en">Reminders arrive 90, 45 and 10 days before expiry. To extend, submit a Service Request before expiry, ideally 3 months ahead, explaining benefits realised and any changes to duties.</p></div>
+        <div class="card"><h4><span class="zh">⑧ 以官方答复为准</span><span class="en">⑧ Confirm with RMIT</span></h4><p class="zh">具体头衔、期限、费用与签证安排可能因学院、校区和个人情况而异；正式办理前请与 RMIT People team / Global Mobility 及相关学院确认。</p><p class="en">Actual titles, terms, costs and visa arrangements may vary by area, campus and individual circumstances; confirm with RMIT People team / Global Mobility and the host area before proceeding.</p></div>
+      </div>
+
+      <div class="callout red">
+        <b><span class="zh">重要提示</span><span class="en">Important</span></b>
+        <span class="zh">本页是学习与沟通用的双语摘要，不构成法律、移民或人事建议。所有期限、资格与流程以 RMIT 官方英文原文及 People team 的书面确认为准。</span>
+        <span class="en">This page is a bilingual summary for study and communication, not legal, immigration or HR advice. All terms, eligibility and processes are governed by RMIT’s official English text and written confirmation from People team.</span>
+      </div></div>
+  <div class="tri-block tri-vi" data-label="Tiếng Việt" lang="vi"><div class="eyebrow">09 · For CSC Scholars</div>
+      <h2>Tám lưu ý thực tiễn cho học giả CSC</h2>
+      <p class="lede">Các lưu ý dưới đây chuyển hóa quy định thành thực tiễn; không thay thế ý kiến chính thức của RMIT.</p>
+
+      <div class="grid two" style="margin-top:18px">
+        <div class="card"><h4>① Thời hạn phải khớp</h4><p>Chuyến thăm 12 tháng của CSC nằm trong khung 3 tháng – 2 năm của học giả thỉnh giảng RMIT; ngày bắt đầu và kết thúc trên thư mời, hồ sơ đề cử và đơn xin thị thực phải thống nhất.</p></div>
+        <div class="card"><h4>② Nêu rõ tư cách không hưởng lương</h4><p>Bổ nhiệm danh dự không phải quan hệ lao động: RMIT không trả lương và không có bảo hiểm tai nạn lao động. Đề cử nên nêu nguồn tài trợ (CSC) và phần chi phí do đơn vị chịu, tránh nhầm với đường bảo lãnh 482.</p></div>
+        <div class="card"><h4>③ Dành thời gian cho thị thực</h4><p>Bảo lãnh của RMIT yêu cầu thời gian thỉnh giảng tối thiểu 3 tháng; cần bảo hiểm y tế khi xin thị thực; thông báo cấp thị thực phải đến People team trước ngày bắt đầu. Nên dự phòng đủ thời gian trước ngày dự kiến khởi hành.</p></div>
+        <div class="card"><h4>④ Thị thực thăm viếng không được làm việc có lương</h4><p>Học giả thỉnh giảng quốc tế dùng thị thực thăm viếng không được làm việc có lương trừ khi xin và được chấp thuận thay đổi điều kiện thị thực. Tài trợ CSC không phải thù lao của RMIT nhưng vẫn phải tuân thủ điều kiện thị thực.</p></div>
+        <div class="card"><h4>⑤ Đơn vị tiếp nhận khởi xướng đề cử</h4><p>Đề cử cần Trưởng khoa/Giám đốc trung tâm ủng hộ và Phó Hiệu trưởng phê duyệt; học giả nên phối hợp với giáo sư tiếp nhận để theo dõi tiến độ, tài liệu và chi phí.</p></div>
+        <div class="card"><h4>⑥ Ưu tiên tuân thủ khi đến</h4><p>Hoàn thành sớm mô-đun hội nhập và quản trị thông tin/quyền riêng tư/an ninh mạng; xác nhận email RMIT, quyền thư viện và nơi làm việc; báo cáo sự cố kịp thời.</p></div>
+        <div class="card"><h4>⑦ Ghi nhớ mốc 90/45/10</h4><p>Nhắc nhở được gửi trước 90, 45 và 10 ngày. Nếu cần gia hạn, gửi Phiếu yêu cầu dịch vụ trước khi hết hạn, tốt nhất trước 3 tháng, kèm giải trình lợi ích đã đạt được và thay đổi nhiệm vụ.</p></div>
+        <div class="card"><h4>⑧ Xác nhận với RMIT</h4><p>Chức danh, thời hạn, chi phí và thỏa thuận thị thực thực tế có thể khác theo đơn vị, cơ sở và hoàn cảnh cá nhân; hãy xác nhận với People team / Global Mobility của RMIT và đơn vị tiếp nhận trước khi tiến hành.</p></div>
+      </div>
+
+      <div class="callout red">
+        <b>Lưu ý quan trọng</b>
+        Đây là bản tóm tắt tiếng Việt dùng cho học tập và trao đổi, không phải tư vấn pháp lý, xuất nhập cảnh hay nhân sự. Mọi thời hạn, điều kiện và quy trình do văn bản tiếng Anh chính thức của RMIT và xác nhận bằng văn bản của People team quyết định.
+      </div></div>
+</section>
+<section id="glossary">
+  <div class="tri-block tri-zh" data-label="中文" lang="zh-CN"><div class="eyebrow">10 · Glossary</div>
       <h2><span class="zh">术语表</span><span class="en">Glossary</span></h2>
       <p class="lede zh">阅读 RMIT 文件时最容易混淆的术语，按英文首字母整理。</p>
       <p class="lede en">Key terms that commonly cause confusion, in alphabetical order.</p>
@@ -855,41 +1501,95 @@ footer .fine{margin-top:10px;font-size:11.5px;line-height:1.7}
             <tr><td>482 visa</td><td><span class="zh">临时技术短缺签证</span><span class="en">Temporary Skill Shortage visa</span></td><td><span class="zh">因服务获酬并由该签证担保的学术人员不适用本政策。</span><span class="en">Paid academics sponsored under this visa are outside this Policy.</span></td></tr>
           </tbody>
         </table>
-      </div>
+      </div></div>
+  <div class="tri-block tri-en" data-label="English" lang="en"><div class="eyebrow">10 · Glossary</div>
+      <h2><span class="zh">术语表</span><span class="en">Glossary</span></h2>
+      <p class="lede zh">阅读 RMIT 文件时最容易混淆的术语，按英文首字母整理。</p>
+      <p class="lede en">Key terms that commonly cause confusion, in alphabetical order.</p>
 
-      <footer>
-        <div class="links">
-          <a href="https://policies.rmit.edu.au/document/view.php?id=101" target="_blank" rel="noopener">RMIT Honorary Appointments Policy (101) ↗</a>
-          <a href="https://policies.rmit.edu.au/document/view.php?id=102" target="_blank" rel="noopener">RMIT Honorary Appointments Procedure (102) ↗</a>
-          <a href="https://policies.rmit.edu.au/" target="_blank" rel="noopener">RMIT Policy Register ↗</a>
-        </div>
-        <div><span class="zh">整理日期：2026 年 12 月 13 日 · 仅供个人学习与申请准备使用</span><span class="en">Compiled 13 December 2026 · For personal study and application preparation</span></div>
-        <div class="fine"><span class="zh">本页为 RMIT 公开政策页面的非官方双语摘要，未逐字翻译全文，也未纳入 Schedule 1 与 Status and Details 的全部内容。如与 RMIT 官方英文原文不一致，以官方原文为准。</span><span class="en">This is an unofficial bilingual summary of publicly available RMIT policy pages. It is not a verbatim translation and does not reproduce Schedule 1 or the full Status and Details. The official English text prevails in case of inconsistency.</span></div>
-      </footer>
-    </section>
+      <div class="table-wrap">
+        <table class="tbl glossary">
+          <thead>
+            <tr><th><span class="zh">英文</span><span class="en">English</span></th><th><span class="zh">中文</span><span class="en">Chinese</span></th><th><span class="zh">说明</span><span class="en">Notes</span></th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Academic Partner</td><td><span class="zh">学术伙伴（学院联系人）</span><span class="en">Academic Partner</span></td><td><span class="zh">学院/portfolio 内负责规划与资源的联系人，与 People team 合作处理提名或延期。</span><span class="en">Area contact responsible for planning and resources, working with People team on nominations or extensions.</span></td></tr>
+            <tr><td>Adjunct</td><td><span class="zh">兼职学术聘任</span><span class="en">Adjunct</span></td><td><span class="zh">与大学有持续联系但非雇员的外部学术人员头衔系列。</span><span class="en">A title series for external academics with an ongoing association but not employed by the University.</span></td></tr>
+            <tr><td>Co-option</td><td><span class="zh">增补邀请</span><span class="en">Co-option</span></td><td><span class="zh">经邀请加入大学机构；荣誉聘任者通常不得成为机构成员，除非经 co-option。</span><span class="en">Invited membership of a University body; honorary appointees generally cannot be members unless co-opted.</span></td></tr>
+            <tr><td>DVC</td><td><span class="zh">副校长</span><span class="en">Deputy Vice-Chancellor</span></td><td><span class="zh">相关 DVC 是多数荣誉、兼职与访问头衔的审批人。</span><span class="en">The relevant DVC approves most honorary, adjunct and visiting titles.</span></td></tr>
+            <tr><td>Emeritus</td><td><span class="zh">荣休</span><span class="en">Emeritus</span></td><td><span class="zh">单数、包容性、非性别化头衔；由专门委员会审批。</span><span class="en">A singular, inclusive, gender-neutral title; approved by a dedicated committee.</span></td></tr>
+            <tr><td>Honorary appointment</td><td><span class="zh">荣誉聘任</span><span class="en">Honorary appointment</span></td><td><span class="zh">不构成雇佣关系的头衔聘任，可能附带设施、保险等安排。</span><span class="en">A title-based appointment that is not employment; may carry facilities and insurance arrangements.</span></td></tr>
+            <tr><td>Schedule 1</td><td><span class="zh">附件一</span><span class="en">Schedule 1</span></td><td><span class="zh">规定各荣誉头衔的定义、等同学术层级、标准、期限与批准权限。</span><span class="en">Sets definitions, academic equivalence, standards, terms and approving authority for each title.</span></td></tr>
+            <tr><td>Service Request</td><td><span class="zh">服务请求表单</span><span class="en">Service Request</span></td><td><span class="zh">提名与延期均通过该表单提交（ServiceNow）。</span><span class="en">The form (ServiceNow) used for both nominations and extensions.</span></td></tr>
+            <tr><td>Visiting academic</td><td><span class="zh">访问学者</span><span class="en">Visiting academic</span></td><td><span class="zh">每次 3 个月至 2 年；须符合签证与保险要求。</span><span class="en">Three months to two years per visit; subject to visa and insurance requirements.</span></td></tr>
+            <tr><td>WWCC</td><td><span class="zh">与儿童工作核查</span><span class="en">Working with Children Check</span></td><td><span class="zh">涉及儿童相关工作时必须满足的核查要求。</span><span class="en">The check required for child-related work.</span></td></tr>
+            <tr><td>482 visa</td><td><span class="zh">临时技术短缺签证</span><span class="en">Temporary Skill Shortage visa</span></td><td><span class="zh">因服务获酬并由该签证担保的学术人员不适用本政策。</span><span class="en">Paid academics sponsored under this visa are outside this Policy.</span></td></tr>
+          </tbody>
+        </table>
+      </div></div>
+  <div class="tri-block tri-vi" data-label="Tiếng Việt" lang="vi"><div class="eyebrow">10 · Glossary</div>
+      <h2>Thuật ngữ</h2>
+      <p class="lede">Các thuật ngữ dễ nhầm khi đọc tài liệu RMIT, xếp theo thứ tự tiếng Anh.</p>
+
+      <div class="table-wrap">
+        <table class="tbl glossary">
+          <thead><tr><th>English</th><th>Tiếng Việt</th><th>Ghi chú</th></tr></thead>
+          <tbody>
+            <tr><td>Academic Partner</td><td>Đối tác học thuật (đầu mối của đơn vị)</td><td>Đầu mối phụ trách kế hoạch và nguồn lực trong trường/đơn vị, phối hợp với People team về đề cử hoặc gia hạn.</td></tr>
+            <tr><td>Adjunct</td><td>Kiêm nhiệm</td><td>Nhóm chức danh dành cho học giả bên ngoài có quan hệ thường xuyên nhưng không phải nhân viên Đại học.</td></tr>
+            <tr><td>Co-option</td><td>Đồng chọn / mời tham gia</td><td>Được mời trở thành thành viên của một cơ quan Đại học; người được bổ nhiệm danh dự thường không được là thành viên trừ khi được co-option.</td></tr>
+            <tr><td>DVC</td><td>Phó Hiệu trưởng</td><td>Phó Hiệu trưởng phụ trách là người phê duyệt phần lớn chức danh danh dự, kiêm nhiệm và thỉnh giảng.</td></tr>
+            <tr><td>Emeritus</td><td>Emeritus (Giáo sư Emeritus)</td><td>Chức danh số ít, bao trùm, trung tính về giới; do hội đồng chuyên trách phê duyệt.</td></tr>
+            <tr><td>Honorary appointment</td><td>Bổ nhiệm danh dự</td><td>Bổ nhiệm theo chức danh, không phải quan hệ lao động; có thể kèm cơ sở vật chất và bảo hiểm.</td></tr>
+            <tr><td>Schedule 1</td><td>Phụ lục 1</td><td>Quy định định nghĩa, tương đương học thuật, tiêu chí, thời hạn và thẩm quyền phê duyệt của từng chức danh.</td></tr>
+            <tr><td>Service Request</td><td>Phiếu yêu cầu dịch vụ</td><td>Biểu mẫu (ServiceNow) dùng để gửi đề cử và yêu cầu gia hạn.</td></tr>
+            <tr><td>Visiting academic</td><td>Học giả thỉnh giảng</td><td>Thời hạn 3 tháng đến 2 năm mỗi lần; phải đáp ứng yêu cầu thị thực và bảo hiểm.</td></tr>
+            <tr><td>WWCC</td><td>Kiểm tra điều kiện làm việc với trẻ em</td><td>Yêu cầu bắt buộc đối với công việc liên quan đến trẻ em.</td></tr>
+            <tr><td>482 visa</td><td>Thị thực 482 (Temporary Skill Shortage)</td><td>Học giả được trả thù lao và bảo lãnh theo thị thực này không thuộc phạm vi chính sách.</td></tr>
+          </tbody>
+        </table>
+      </div></div>
+</section>
+<footer>
+  <div class="links">
+    <a href="https://policies.rmit.edu.au/document/view.php?id=101" target="_blank" rel="noopener">RMIT Honorary Appointments Policy (101) ↗</a>
+    <a href="https://policies.rmit.edu.au/document/view.php?id=102" target="_blank" rel="noopener">RMIT Honorary Appointments Procedure (102) ↗</a>
+    <a href="https://policies.rmit.edu.au/" target="_blank" rel="noopener">RMIT Policy Register ↗</a>
+  </div>
+  <div class="m-zh">整理日期：2026 年 12 月 13 日 · 仅供个人学习与申请准备使用</div>
+  <div class="m-en">Compiled 13 December 2026 · For personal study and application preparation</div>
+  <div class="m-vi">Biên soạn: 13 tháng 12 năm 2026 · Chỉ dùng cho mục đích học tập và chuẩn bị hồ sơ cá nhân</div>
+  <div class="fine m-zh">本页为 RMIT 公开政策页面的非官方三语摘要，未逐字翻译全文，也未纳入 Schedule 1 与 Status and Details 的全部内容。如与 RMIT 官方英文原文不一致，以官方原文为准。</div>
+  <div class="fine m-en">This is an unofficial trilingual summary of publicly available RMIT policy pages. It is not a verbatim translation and does not reproduce Schedule 1 or the full Status and Details. The official English text prevails in case of inconsistency.</div>
+  <div class="fine m-vi">Đây là bản tóm tắt ba ngôn ngữ không chính thức từ các trang chính sách công khai của RMIT, không phải bản dịch nguyên văn và không bao gồm toàn bộ Schedule 1 hoặc mục Status and Details. Nếu có khác biệt với văn bản tiếng Anh chính thức của RMIT, văn bản chính thức có hiệu lực áp dụng.</div>
+</footer>
   </main>
 </div>
-
 <script>
 (function(){
   var body=document.body;
-  var btns=Array.prototype.slice.call(document.querySelectorAll('.lang-switch button'));
-  function setLang(lang,persist){
-    body.classList.remove('lang-zh','lang-en','lang-both');
-    body.classList.add('lang-'+lang);
-    btns.forEach(function(b){b.classList.toggle('active',b.dataset.lang===lang);});
-    if(persist!==false){try{localStorage.setItem('rmit-policy-lang',lang);}catch(e){}}
+  var btns=Array.prototype.slice.call(document.querySelectorAll('.mode-switch button'));
+  var start=document.getElementById('startBtn');
+  var labels={all:'开始阅读',zh:'开始阅读',en:'Start reading',vi:'Bắt đầu đọc'};
+  function setMode(m,persist){
+    if(!labels[m]) m='all';
+    body.setAttribute('data-mode',m);
+    btns.forEach(function(b){
+      var on=b.getAttribute('data-mode')===m;
+      b.classList.toggle('active',on);
+      b.setAttribute('aria-pressed',on?'true':'false');
+    });
+    start.textContent=labels[m];
+    if(persist!==false){try{localStorage.setItem('rmit-mode',m);}catch(e){}}
   }
-  btns.forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.lang);});});
+  btns.forEach(function(b){b.addEventListener('click',function(){setMode(b.getAttribute('data-mode'));});});
   var saved=null;
-  try{saved=localStorage.getItem('rmit-policy-lang');}catch(e){}
-  if(saved){setLang(saved,false);}
-  else if(navigator.language && !/^zh/i.test(navigator.language)){setLang('en',false);}
+  try{saved=localStorage.getItem('rmit-mode');}catch(e){}
+  if(saved){setMode(saved,false);}
 
   var bar=document.getElementById('progress');
   function onScroll(){
-    var h=document.documentElement;
-    var max=h.scrollHeight-h.clientHeight;
+    var h=document.documentElement, max=h.scrollHeight-h.clientHeight;
     bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';
   }
   window.addEventListener('scroll',onScroll,{passive:true});onScroll();
@@ -908,12 +1608,19 @@ footer .fine{margin-top:10px;font-size:11.5px;line-height:1.7}
   }
 
   var boxes=Array.prototype.slice.call(document.querySelectorAll('.checklist input'));
-  function save(){try{localStorage.setItem('rmit-check',JSON.stringify(boxes.map(function(b){return b.checked;})));}catch(e){}}
+  var n=Math.round(boxes.length/3);
+  function save(){try{localStorage.setItem('rmit-check-tri',JSON.stringify(boxes.slice(0,n).map(function(b){return b.checked;})));}catch(e){}}
   try{
-    var v=JSON.parse(localStorage.getItem('rmit-check')||'[]');
-    boxes.forEach(function(b,i){if(v[i])b.checked=true;});
+    var v=JSON.parse(localStorage.getItem('rmit-check-tri')||'[]');
+    boxes.forEach(function(b,i){if(v[i%n])b.checked=true;});
   }catch(e){}
-  boxes.forEach(function(b){b.addEventListener('change',save);});
+  boxes.forEach(function(b,i){
+    b.addEventListener('change',function(){
+      var k=i%n;
+      boxes.forEach(function(x,j){if(j%n===k)x.checked=b.checked;});
+      save();
+    });
+  });
 })();
 </script>
 </body>
