@@ -330,13 +330,6 @@ body[data-mode="en"] .m-zh, body[data-mode="en"] .m-vi{display:none!important}
 body[data-mode="vi"] .m-zh, body[data-mode="vi"] .m-en{display:none!important}
 
 .tri-block{display:block}
-body[data-mode="all"] .tri-block+.tri-block{margin-top:46px;padding-top:30px;border-top:1px dashed var(--line)}
-body[data-mode="all"] .tri-block::before{
-  content:attr(data-label);display:inline-block;margin-bottom:12px;
-  padding:4px 11px;border:1px solid var(--line);border-radius:999px;background:#fff;
-  font-size:10.5px;letter-spacing:.1em;color:var(--muted);font-weight:700;
-}
-body:not([data-mode="all"]) .tri-block::before{display:none}
 
 /* Chinese layer: hide English; English layer: hide Chinese */
 .tri-zh .en{display:none!important}
@@ -346,7 +339,6 @@ body:not([data-mode="all"]) .tri-block::before{display:none}
 
 /* hero language blocks */
 .hero-lang{display:block}
-body[data-mode="all"] .hero-lang+.hero-lang{margin-top:20px;padding-top:18px;border-top:1px solid rgba(255,255,255,.16)}
 .hero-lang h1{margin-top:8px}
 .hero-lang .meta{margin-top:14px}
 .hero .m-vi h1{font-family:Georgia,"Times New Roman",serif}
@@ -360,7 +352,6 @@ footer .m-zh,footer .m-en,footer .m-vi{display:block}
 /* mode switch (redesigned) */
 .mode-switch{display:flex;align-items:center;gap:2px;flex:none;white-space:nowrap}
 .mode-switch button{font-size:12px;padding:6px 11px}
-.mode-switch button[data-mode="all"]{letter-spacing:.02em}
 @media (max-width:640px){
   .nav-lang span{display:inline!important}
   .nav-lang span+span::before{content:" · "}
@@ -373,7 +364,7 @@ footer .m-zh,footer .m-en,footer .m-vi{display:block}
 
 </style>
 </head>
-<body data-mode="all">
+<body data-mode="zh">
 <div class="progress" id="progress"></div>
 <header class="topbar">
   <div class="brand">
@@ -381,8 +372,7 @@ footer .m-zh,footer .m-en,footer .m-vi{display:block}
     <span>Policy Brief<small>Honorary Appointments · 2026</small></span>
   </div>
   <div class="lang-switch mode-switch" role="group" aria-label="显示语言 / Display language">
-    <button data-mode="all" class="active" aria-pressed="true" title="三语对照 / Trilingual">三语</button>
-    <button data-mode="zh" aria-pressed="false" title="中文">中文</button>
+    <button data-mode="zh" class="active" aria-pressed="true" title="中文">中文</button>
     <button data-mode="en" aria-pressed="false" title="English">EN</button>
     <button data-mode="vi" aria-pressed="false" title="Tiếng Việt">VI</button>
   </div>
@@ -1570,9 +1560,9 @@ footer .m-zh,footer .m-en,footer .m-vi{display:block}
   var body=document.body;
   var btns=Array.prototype.slice.call(document.querySelectorAll('.mode-switch button'));
   var start=document.getElementById('startBtn');
-  var labels={all:'开始阅读 / Read / Đọc',zh:'开始阅读',en:'Start reading',vi:'Bắt đầu đọc'};
+  var labels={zh:'开始阅读',en:'Start reading',vi:'Bắt đầu đọc'};
   function setMode(m,persist){
-    if(!labels[m]) m='all';
+    if(!labels[m]) m='zh';
     body.setAttribute('data-mode',m);
     btns.forEach(function(b){
       var on=b.getAttribute('data-mode')===m;
@@ -1585,7 +1575,11 @@ footer .m-zh,footer .m-en,footer .m-vi{display:block}
   btns.forEach(function(b){b.addEventListener('click',function(){setMode(b.getAttribute('data-mode'));});});
   var saved=null;
   try{saved=localStorage.getItem('rmit-mode');}catch(e){}
-  if(saved){setMode(saved,false);}else{setMode('all',false);}
+  if(saved){setMode(saved,false);}
+  else{
+    var lang=(navigator.language||'').toLowerCase();
+    setMode(lang.indexOf('zh')===0?'zh':(lang.indexOf('vi')===0?'vi':'en'),false);
+  }
 
   var bar=document.getElementById('progress');
   function onScroll(){

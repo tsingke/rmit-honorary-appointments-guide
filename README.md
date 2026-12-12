@@ -23,7 +23,7 @@ An unofficial trilingual guide (Chinese / English / Vietnamese) to RMIT Universi
 
 ### Features
 
-- **三语 / 中文 / English / Tiếng Việt** view switch — all three languages shown together by default
+- **中文 / English / Tiếng Việt** language switch — one language shown at a time
 - Self-contained single HTML file — no build step, works offline
 - Responsive layout and print-friendly styles
 - Diagrams, process steps and a checklist with local progress saving
@@ -55,7 +55,7 @@ This is an unofficial trilingual summary for personal study and communication. I
 
 ### 特点
 
-- **三语 / 中文 / English / Tiếng Việt** 四种视图：默认三语同屏，可切换单语
+- **中文 / English / Tiếng Việt** 三语切换，每次显示一种语言
 - 单文件 HTML，无需构建，可离线打开
 - 响应式布局与打印样式
 - 流程图、步骤卡与可勾选清单（进度保存在本机浏览器）
@@ -87,7 +87,7 @@ Guide trilingue non officiel (chinois / anglais / vietnamien) de la **Honorary A
 
 ### Caractéristiques
 
-- Bascule **三语 / 中文 / English / Tiếng Việt** — les trois langues sont affichées ensemble par défaut
+- Bascule **中文 / English / Tiếng Việt** — une langue affichée à la fois
 - Fichier HTML unique et autonome — aucune compilation, fonctionne hors ligne
 - Mise en page adaptative et styles d'impression
 - Schémas, étapes du processus et liste de contrôle avec sauvegarde locale
@@ -119,7 +119,7 @@ Hướng dẫn ba ngôn ngữ không chính thức (Trung / Anh / Việt) về *
 
 ### Tính năng
 
-- Chuyển đổi **三语 / 中文 / English / Tiếng Việt** — mặc định hiển thị cả ba ngôn ngữ
+- Chuyển đổi **中文 / English / Tiếng Việt** — mỗi lần hiển thị một ngôn ngữ
 - Tệp HTML duy nhất, không cần biên dịch, dùng được ngoại tuyến
 - Bố cục thích ứng và kiểu in
 - Sơ đồ, các bước quy trình và danh mục kiểm tra có lưu tiến độ trên trình duyệt
