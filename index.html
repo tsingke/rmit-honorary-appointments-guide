@@ -322,6 +322,36 @@ footer .fine{margin-top:10px;font-size:11.5px;line-height:1.7}
 
 
 /* ===== Trilingual layout ===== */
+
+/* ===== Mobile polish ===== */
+@media (max-width:1080px){
+  .sidebar nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .sidebar nav a{padding:10px 12px;min-height:48px;align-items:flex-start;border-radius:12px;line-height:1.45}
+  .sidebar nav a .no{min-width:22px;padding-top:1px}
+  .sidebar .src{display:none}
+}
+@media (max-width:360px){
+  .sidebar nav{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  section{margin-top:46px}
+  .hero{padding:26px 20px}
+  .card{padding:16px 16px 14px}
+  .step .body{padding:13px 14px 12px}
+  .bars,.timeline{padding:16px}
+  .table-wrap{border-radius:12px}
+}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;
+  background:var(--ink);color:#fff;display:grid;place-items:center;
+  font-size:18px;line-height:1;text-decoration:none;z-index:45;
+  box-shadow:0 10px 26px rgba(19,26,38,.28);
+  opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:var(--red);text-decoration:none}
+@media (max-width:640px){.to-top{right:14px;bottom:14px;width:42px;height:42px}}
+
 body[data-mode="zh"] .tri-en, body[data-mode="zh"] .tri-vi{display:none!important}
 body[data-mode="en"] .tri-zh, body[data-mode="en"] .tri-vi{display:none!important}
 body[data-mode="vi"] .tri-zh, body[data-mode="vi"] .tri-en{display:none!important}
@@ -358,8 +388,6 @@ body[data-mode="vi"] .mode-switch button[data-mode="vi"]{
   background:var(--ink);color:#fff;box-shadow:0 4px 12px rgba(19,26,38,.18);
 }
 @media (max-width:640px){
-  .nav-lang span{display:inline!important}
-  .nav-lang span+span::before{content:" · "}
   .mode-switch button{font-size:11px;padding:5px 8px}
   .topbar{gap:8px}
 }
@@ -369,15 +397,12 @@ body[data-mode="vi"] .mode-switch button[data-mode="vi"]{
 
 </style>
 </head>
-<body data-mode="zh">
+<body data-mode="en">
 <script>
 (function(){
   var m=null;
   try{m=localStorage.getItem('rmit-mode');}catch(e){}
-  if(!m||['zh','en','vi'].indexOf(m)<0){
-    var l=(navigator.language||'').toLowerCase();
-    m=l.indexOf('zh')===0?'zh':(l.indexOf('vi')===0?'vi':'en');
-  }
+  if(!m||['zh','en','vi'].indexOf(m)<0){m='en';}
   document.body.setAttribute('data-mode',m);
 })();
 </script>
@@ -1571,12 +1596,13 @@ body[data-mode="vi"] .mode-switch button[data-mode="vi"]{
 </footer>
   </main>
 </div>
+<a class="to-top" id="toTop" href="#top" aria-label="Back to top">↑</a>
 <script>
 (function(){
   var body=document.body;
   var btns=Array.prototype.slice.call(document.querySelectorAll('.mode-switch button'));
   function setMode(m,persist){
-    if(['zh','en','vi'].indexOf(m)<0) m='zh';
+    if(['zh','en','vi'].indexOf(m)<0) m='en';
     body.setAttribute('data-mode',m);
     btns.forEach(function(b){
       b.setAttribute('aria-pressed',b.getAttribute('data-mode')===m?'true':'false');
@@ -1584,15 +1610,17 @@ body[data-mode="vi"] .mode-switch button[data-mode="vi"]{
     if(persist!==false){try{localStorage.setItem('rmit-mode',m);}catch(e){}}
   }
   btns.forEach(function(b){b.addEventListener('click',function(){setMode(b.getAttribute('data-mode'));});});
-  var current=body.getAttribute('data-mode')||'zh';
+  var current=body.getAttribute('data-mode')||'en';
   var saved=null;
   try{saved=localStorage.getItem('rmit-mode');}catch(e){}
   if(saved&&['zh','en','vi'].indexOf(saved)>=0){setMode(saved,false);}else{setMode(current,false);}
 
   var bar=document.getElementById('progress');
+  var toTop=document.getElementById('toTop');
   function onScroll(){
     var h=document.documentElement, max=h.scrollHeight-h.clientHeight;
     bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';
+    if(toTop){toTop.classList.toggle('show',h.scrollTop>600);}
   }
   window.addEventListener('scroll',onScroll,{passive:true});onScroll();
 
