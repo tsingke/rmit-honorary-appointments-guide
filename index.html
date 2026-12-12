@@ -324,6 +324,25 @@ footer .fine{margin-top:10px;font-size:11.5px;line-height:1.7}
 /* ===== Trilingual layout ===== */
 
 /* ===== Mobile polish ===== */
+
+@media (max-width:1080px){
+  .hero-grid{grid-template-columns:minmax(0,1fr)}
+  .hero .inner{min-width:0}
+}
+@media (max-width:640px){
+  .hero .actions{flex-wrap:nowrap;gap:5px;margin-top:22px;overflow-x:auto;scrollbar-width:none}
+  .hero .actions::-webkit-scrollbar{display:none}
+  .hero .actions .btn{padding:7px 9px;font-size:11px;white-space:nowrap;flex:0 0 auto}
+}
+@media (max-width:360px){
+  .hero .actions{gap:4px}
+  .hero .actions .btn{padding:5px 6px;font-size:10px}
+}
+@media (max-width:330px){
+  .hero .actions{gap:3px}
+  .hero .actions .btn{padding:5px 4px;font-size:9.5px}
+}
+
 @media (max-width:1080px){
   .sidebar nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
   .sidebar nav a{padding:10px 12px;min-height:48px;align-items:flex-start;border-radius:12px;line-height:1.45}
