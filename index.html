@@ -1585,7 +1585,7 @@ footer .m-zh,footer .m-en,footer .m-vi{display:block}
   btns.forEach(function(b){b.addEventListener('click',function(){setMode(b.getAttribute('data-mode'));});});
   var saved=null;
   try{saved=localStorage.getItem('rmit-mode');}catch(e){}
-  if(saved){setMode(saved,false);}
+  if(saved){setMode(saved,false);}else{setMode('all',false);}
 
   var bar=document.getElementById('progress');
   function onScroll(){
