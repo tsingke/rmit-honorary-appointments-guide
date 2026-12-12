@@ -1,39 +1,135 @@
-# RMIT Honorary Appointments — Bilingual Guide / RMIT 荣誉聘任政策与程序 · 双语导读
+# RMIT Honorary Appointments — Bilingual Guide
 
-An unofficial bilingual guide (Chinese / English) to RMIT University's **Honorary Appointments Policy** (document ID 101) and **Honorary Appointments Procedure** (document ID 102), prepared for visiting scholars and international collaborators.
+[English](#english) · [中文](#中文) · [Français](#français) · [Tiếng Việt](#tiếng-việt)
 
-面向 CSC 访问学者与国际合作导师的 RMIT《荣誉聘任政策》与《荣誉聘任程序》中英双语导读。
-
-**Live page / 在线页面:** https://tsingke.github.io/rmit-honorary-appointments-guide/
+**Live page / 在线页面 / Page en ligne / Trang trực tuyến:** https://tsingke.github.io/rmit-honorary-appointments-guide/
 
 ![Preview](og-cover.png)
 
-## What's inside / 内容
+## English
 
-- Who is covered — and who is not / 适用范围与例外
-- Titles, durations and referee requirements / 头衔、期限与推荐人
-- Nomination and approval flow / 提名与审批流程
-- 90/45/10-day expiry notices and extensions / 到期提醒与续期
-- Rights, obligations, insurance and IP / 权利、义务、保险与知识产权
-- Checklist for nomination and arrival / 提名与到校清单
-- Practical notes for CSC visiting scholars / CSC 访问学者实务提示
-- Glossary / 术语表
+An unofficial bilingual guide (Chinese / English) to RMIT University's **Honorary Appointments Policy** (document ID 101) and **Honorary Appointments Procedure** (document ID 102), prepared for visiting scholars and international collaborators.
 
-## Features / 特点
+### What's inside
+
+- Who is covered — and who is not
+- Titles, durations and referee requirements
+- Nomination and approval flow
+- 90/45/10-day expiry notices and extensions
+- Rights, obligations, insurance and intellectual property
+- Checklist for nomination and arrival
+- Practical notes for CSC visiting scholars
+- Glossary
+
+### Features
 
 - **中文 / English / 中英对照** language toggle
-- Self-contained single HTML file — no build step, works offline / 单文件，无需构建，可离线打开
-- Responsive layout and print-friendly styles / 响应式与打印样式
-- Diagrams, process steps, checklist with local progress saving / 流程图、步骤卡、可勾选清单
+- Self-contained single HTML file — no build step, works offline
+- Responsive layout and print-friendly styles
+- Diagrams, process steps and a checklist with local progress saving
 
-## Official sources / 官方来源
+### Official sources
 
 - Honorary Appointments Policy (ID 101): https://policies.rmit.edu.au/document/view.php?id=101
 - Honorary Appointments Procedure (ID 102): https://policies.rmit.edu.au/document/view.php?id=102
 - RMIT Policy Register: https://policies.rmit.edu.au/
 
-## Disclaimer / 免责声明
+### Disclaimer
 
 This is an unofficial bilingual summary for personal study and communication. It is not a verbatim translation, does not reproduce Schedule 1 or the full *Status and Details*, and is **not legal, immigration or HR advice**. The official English text prevails.
 
+## 中文
+
+面向 CSC 访问学者与国际合作导师的 RMIT《荣誉聘任政策》（文件 ID 101）与《荣誉聘任程序》（文件 ID 102）中英双语导读。
+
+### 内容
+
+- 适用范围与例外
+- 头衔、期限与推荐人要求
+- 提名与审批流程
+- 到期前 90/45/10 天提醒与续期
+- 权利、义务、保险与知识产权
+- 提名与到校材料清单
+- CSC 访问学者实务提示
+- 术语表
+
+### 特点
+
+- **中文 / English / 中英对照** 三种语言模式
+- 单文件 HTML，无需构建，可离线打开
+- 响应式布局与打印样式
+- 流程图、步骤卡与可勾选清单（进度保存在本机浏览器）
+
+### 官方来源
+
+- Honorary Appointments Policy (ID 101)：https://policies.rmit.edu.au/document/view.php?id=101
+- Honorary Appointments Procedure (ID 102)：https://policies.rmit.edu.au/document/view.php?id=102
+- RMIT Policy Register：https://policies.rmit.edu.au/
+
+### 免责声明
+
 本页为非官方双语摘要，仅供个人学习与沟通使用；非逐字翻译，未纳入 Schedule 1 与 *Status and Details* 的全部内容，不构成法律、移民或人事建议。如与 RMIT 官方英文原文不一致，以官方原文为准。
+
+## Français
+
+Guide bilingue non officiel (chinois / anglais) de la **Honorary Appointments Policy** (document ID 101) et de la **Honorary Appointments Procedure** (document ID 102) de l'Université RMIT, destiné aux chercheurs invités et aux collaborateurs internationaux.
+
+### Contenu
+
+- Champ d'application et exclusions
+- Titres, durées et exigences relatives aux référents
+- Processus de nomination et d'approbation
+- Rappels à 90/45/10 jours et prolongations
+- Droits, obligations, assurance et propriété intellectuelle
+- Liste de contrôle pour la nomination et l'arrivée
+- Notes pratiques pour les chercheurs invités CSC
+- Glossaire
+
+### Caractéristiques
+
+- Bascule de langue **中文 / English / 中英对照**
+- Fichier HTML unique et autonome — aucune compilation, fonctionne hors ligne
+- Mise en page adaptative et styles d'impression
+- Schémas, étapes du processus et liste de contrôle avec sauvegarde locale
+
+### Sources officielles
+
+- Honorary Appointments Policy (ID 101) : https://policies.rmit.edu.au/document/view.php?id=101
+- Honorary Appointments Procedure (ID 102) : https://policies.rmit.edu.au/document/view.php?id=102
+- RMIT Policy Register : https://policies.rmit.edu.au/
+
+### Avertissement
+
+Il s'agit d'un résumé bilingue non officiel, destiné à l'étude personnelle et à la communication. Ce n'est pas une traduction littérale, il ne reproduit pas le Schedule 1 ni l'intégralité de la rubrique *Status and Details*, et il **ne constitue pas un avis juridique, migratoire ou RH**. Le texte anglais officiel prévaut.
+
+## Tiếng Việt
+
+Hướng dẫn song ngữ không chính thức (Trung / Anh) về **Chính sách Bổ nhiệm Danh dự** (ID 101) và **Quy trình Bổ nhiệm Danh dự** (ID 102) của Đại học RMIT, dành cho học giả thỉnh giảng và cộng tác viên quốc tế.
+
+### Nội dung
+
+- Phạm vi áp dụng và các trường hợp ngoại lệ
+- Chức danh, thời hạn và yêu cầu về người giới thiệu
+- Quy trình đề cử và phê duyệt
+- Nhắc nhở 90/45/10 ngày trước khi hết hạn và gia hạn
+- Quyền, nghĩa vụ, bảo hiểm và sở hữu trí tuệ
+- Danh mục kiểm tra khi đề cử và khi đến
+- Lưu ý thực tiễn cho học giả thỉnh giảng CSC
+- Thuật ngữ
+
+### Tính năng
+
+- Chuyển đổi ngôn ngữ **中文 / English / 中英对照**
+- Tệp HTML duy nhất, không cần biên dịch, dùng được ngoại tuyến
+- Bố cục thích ứng và kiểu in
+- Sơ đồ, các bước quy trình và danh mục kiểm tra có lưu tiến độ trên trình duyệt
+
+### Nguồn chính thức
+
+- Honorary Appointments Policy (ID 101): https://policies.rmit.edu.au/document/view.php?id=101
+- Honorary Appointments Procedure (ID 102): https://policies.rmit.edu.au/document/view.php?id=102
+- RMIT Policy Register: https://policies.rmit.edu.au/
+
+### Miễn trừ trách nhiệm
+
+Đây là bản tóm tắt song ngữ không chính thức, chỉ dành cho mục đích học tập và trao đổi cá nhân. Đây không phải bản dịch nguyên văn, không bao gồm toàn bộ Schedule 1 hoặc mục *Status and Details*, và **không phải là tư vấn pháp lý, xuất nhập cảnh hay nhân sự**. Văn bản tiếng Anh chính thức của RMIT có hiệu lực áp dụng.
