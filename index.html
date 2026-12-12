@@ -352,6 +352,11 @@ footer .m-zh,footer .m-en,footer .m-vi{display:block}
 /* mode switch (redesigned) */
 .mode-switch{display:flex;align-items:center;gap:2px;flex:none;white-space:nowrap}
 .mode-switch button{font-size:12px;padding:6px 11px}
+body[data-mode="zh"] .mode-switch button[data-mode="zh"],
+body[data-mode="en"] .mode-switch button[data-mode="en"],
+body[data-mode="vi"] .mode-switch button[data-mode="vi"]{
+  background:var(--ink);color:#fff;box-shadow:0 4px 12px rgba(19,26,38,.18);
+}
 @media (max-width:640px){
   .nav-lang span{display:inline!important}
   .nav-lang span+span::before{content:" · "}
@@ -365,6 +370,17 @@ footer .m-zh,footer .m-en,footer .m-vi{display:block}
 </style>
 </head>
 <body data-mode="zh">
+<script>
+(function(){
+  var m=null;
+  try{m=localStorage.getItem('rmit-mode');}catch(e){}
+  if(!m||['zh','en','vi'].indexOf(m)<0){
+    var l=(navigator.language||'').toLowerCase();
+    m=l.indexOf('zh')===0?'zh':(l.indexOf('vi')===0?'vi':'en');
+  }
+  document.body.setAttribute('data-mode',m);
+})();
+</script>
 <div class="progress" id="progress"></div>
 <header class="topbar">
   <div class="brand">
@@ -420,7 +436,7 @@ footer .m-zh,footer .m-en,footer .m-vi{display:block}
         <div class="meta"><span>Tài liệu: <b>Policy 101 / Procedure 102</b></span><span>Biên soạn: <b>13/12/2026</b></span><span>Tính chất: <b>Bản tóm tắt ba ngôn ngữ không chính thức</b></span></div>
       </div>
       <div class="actions">
-        <a class="btn primary" id="startBtn" href="#overview">开始阅读</a>
+        <a class="btn primary" id="startBtn" href="#overview"><span class="m-zh">开始阅读</span><span class="m-en">Start reading</span><span class="m-vi">Bắt đầu đọc</span></a>
         <a class="btn ghost" href="https://policies.rmit.edu.au/document/view.php?id=101" target="_blank" rel="noopener">Policy 101 ↗</a>
         <a class="btn ghost" href="https://policies.rmit.edu.au/document/view.php?id=102" target="_blank" rel="noopener">Procedure 102 ↗</a>
       </div>
@@ -1559,27 +1575,19 @@ footer .m-zh,footer .m-en,footer .m-vi{display:block}
 (function(){
   var body=document.body;
   var btns=Array.prototype.slice.call(document.querySelectorAll('.mode-switch button'));
-  var start=document.getElementById('startBtn');
-  var labels={zh:'开始阅读',en:'Start reading',vi:'Bắt đầu đọc'};
   function setMode(m,persist){
-    if(!labels[m]) m='zh';
+    if(['zh','en','vi'].indexOf(m)<0) m='zh';
     body.setAttribute('data-mode',m);
     btns.forEach(function(b){
-      var on=b.getAttribute('data-mode')===m;
-      b.classList.toggle('active',on);
-      b.setAttribute('aria-pressed',on?'true':'false');
+      b.setAttribute('aria-pressed',b.getAttribute('data-mode')===m?'true':'false');
     });
-    start.textContent=labels[m];
     if(persist!==false){try{localStorage.setItem('rmit-mode',m);}catch(e){}}
   }
   btns.forEach(function(b){b.addEventListener('click',function(){setMode(b.getAttribute('data-mode'));});});
+  var current=body.getAttribute('data-mode')||'zh';
   var saved=null;
   try{saved=localStorage.getItem('rmit-mode');}catch(e){}
-  if(saved){setMode(saved,false);}
-  else{
-    var lang=(navigator.language||'').toLowerCase();
-    setMode(lang.indexOf('zh')===0?'zh':(lang.indexOf('vi')===0?'vi':'en'),false);
-  }
+  if(saved&&['zh','en','vi'].indexOf(saved)>=0){setMode(saved,false);}else{setMode(current,false);}
 
   var bar=document.getElementById('progress');
   function onScroll(){
