@@ -881,7 +881,10 @@ footer .fine{margin-top:10px;font-size:11.5px;line-height:1.7}
     if(persist!==false){try{localStorage.setItem('rmit-policy-lang',lang);}catch(e){}}
   }
   btns.forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.lang);});});
-  try{var saved=localStorage.getItem('rmit-policy-lang');if(saved){setLang(saved,false);}}catch(e){}
+  var saved=null;
+  try{saved=localStorage.getItem('rmit-policy-lang');}catch(e){}
+  if(saved){setLang(saved,false);}
+  else if(navigator.language && !/^zh/i.test(navigator.language)){setLang('en',false);}
 
   var bar=document.getElementById('progress');
   function onScroll(){

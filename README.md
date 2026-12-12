@@ -6,6 +6,8 @@ An unofficial bilingual guide (Chinese / English) to RMIT University's **Honorar
 
 **Live page / 在线页面:** https://tsingke.github.io/rmit-honorary-appointments-guide/
 
+![Preview](og-cover.png)
+
 ## What's inside / 内容
 
 - Who is covered — and who is not / 适用范围与例外
